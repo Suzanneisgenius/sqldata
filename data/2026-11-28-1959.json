@@ -1,0 +1,163 @@
+{
+  "utc": "2026-11-28T19:59:51+00:00",
+  "local": "2026-11-29T03:59:51+08:00",
+  "hn": [
+    {
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "score": 274,
+      "comments": 49,
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "hn": "https://news.ycombinator.com/item?id=50680168"
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "score": 748,
+      "comments": 323,
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "hn": "https://news.ycombinator.com/item?id=50676723"
+    },
+    {
+      "title": "Computer Disease",
+      "score": 110,
+      "comments": 41,
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "hn": "https://news.ycombinator.com/item?id=50679708"
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "score": 752,
+      "comments": 256,
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "hn": "https://news.ycombinator.com/item?id=50676390"
+    },
+    {
+      "title": "5.0 Earthquake West of LA",
+      "score": 53,
+      "comments": 9,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "hn": "https://news.ycombinator.com/item?id=50680175"
+    },
+    {
+      "title": "Patrick Collison you are WRONG about street furniture!!!",
+      "score": 82,
+      "comments": 58,
+      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+      "hn": "https://news.ycombinator.com/item?id=50680129"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "score": 197,
+      "comments": 58,
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "hn": "https://news.ycombinator.com/item?id=50676752"
+    },
+    {
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "score": 313,
+      "comments": 115,
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "hn": "https://news.ycombinator.com/item?id=50678901"
+    },
+    {
+      "title": "Physics Breakthrough Simulator",
+      "score": 121,
+      "comments": 38,
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "hn": "https://news.ycombinator.com/item?id=50678273"
+    },
+    {
+      "title": "Farewell",
+      "score": 893,
+      "comments": 371,
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "hn": "https://news.ycombinator.com/item?id=50676672"
+    }
+  ],
+  "github": [
+    {
+      "name": "Marvisak/VIctory",
+      "stars": 14118,
+      "lang": "Rust",
+      "desc": "An attempt at running GTA VI on PC",
+      "url": "https://github.com/Marvisak/VIctory"
+    },
+    {
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "stars": 6448,
+      "lang": "Rust",
+      "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x144",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "stars": 3380,
+      "lang": "Rust",
+      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Wind",
+      "url": "https://github.com/fxceless/victory-fork"
+    },
+    {
+      "name": "ProjectLeonida/mandy",
+      "stars": 3221,
+      "lang": "Python",
+      "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "url": "https://github.com/ProjectLeonida/mandy"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "stars": 2896,
+      "lang": "TypeScript",
+      "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. T",
+      "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "stars": 2800,
+      "lang": "Assembly",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT tr",
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "stars": 2535,
+      "lang": "Swift",
+      "desc": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "name": "os6/nospeaker",
+      "stars": 2016,
+      "lang": "Swift",
+      "desc": "make your macbook's trackpad talk using its haptic motor",
+      "url": "https://github.com/os6/nospeaker"
+    },
+    {
+      "name": "crhywun/g1-acq",
+      "stars": 1857,
+      "lang": "JavaScript",
+      "desc": "",
+      "url": "https://github.com/crhywun/g1-acq"
+    },
+    {
+      "name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "stars": 1788,
+      "lang": "Rust",
+      "desc": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube D",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop"
+    }
+  ],
+  "fx": {
+    "date": "2026-11-27",
+    "rates": {
+      "CNY": 6.6544,
+      "EUR": 0.91266,
+      "GBP": 0.76211,
+      "JPY": 159.54
+    }
+  },
+  "crypto": {
+    "btc": 59312,
+    "btc_24h": -0.898564853425992,
+    "eth": 1645.91,
+    "eth_24h": -1.3984185420956572
+  }
+}

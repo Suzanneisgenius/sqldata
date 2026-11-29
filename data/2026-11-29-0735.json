@@ -1,0 +1,163 @@
+{
+  "utc": "2026-11-29T07:35:23+00:00",
+  "local": "2026-11-29T15:35:23+08:00",
+  "hn": [
+    {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "score": 221,
+      "comments": 62,
+      "url": "https://www.attentionshoppers.net/",
+      "hn": "https://news.ycombinator.com/item?id=50684400"
+    },
+    {
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "score": 28,
+      "comments": 5,
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "hn": "https://news.ycombinator.com/item?id=50685334"
+    },
+    {
+      "title": "People who refuse to let their gadgets die",
+      "score": 28,
+      "comments": 16,
+      "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+      "hn": "https://news.ycombinator.com/item?id=50656350"
+    },
+    {
+      "title": "Optimizing Rustc's next trait solver",
+      "score": 91,
+      "comments": 6,
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "hn": "https://news.ycombinator.com/item?id=50641990"
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "score": 291,
+      "comments": 122,
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "hn": "https://news.ycombinator.com/item?id=50682659"
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "score": 439,
+      "comments": 127,
+      "url": "https://tinysfo.com/",
+      "hn": "https://news.ycombinator.com/item?id=50681616"
+    },
+    {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "score": 66,
+      "comments": 25,
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "hn": "https://news.ycombinator.com/item?id=50683972"
+    },
+    {
+      "title": "The importance of understanding what the fuck is going on",
+      "score": 315,
+      "comments": 191,
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "hn": "https://news.ycombinator.com/item?id=50682381"
+    },
+    {
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "score": 21,
+      "comments": 5,
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "hn": "https://news.ycombinator.com/item?id=50685105"
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "score": 385,
+      "comments": 216,
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "hn": "https://news.ycombinator.com/item?id=50681509"
+    }
+  ],
+  "github": [
+    {
+      "name": "Marvisak/VIctory",
+      "stars": 14214,
+      "lang": "Rust",
+      "desc": "An attempt at running GTA VI on PC",
+      "url": "https://github.com/Marvisak/VIctory"
+    },
+    {
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "stars": 7490,
+      "lang": "Rust",
+      "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x144",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "stars": 3390,
+      "lang": "Rust",
+      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Wind",
+      "url": "https://github.com/fxceless/victory-fork"
+    },
+    {
+      "name": "ProjectLeonida/mandy",
+      "stars": 3356,
+      "lang": "Python",
+      "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "url": "https://github.com/ProjectLeonida/mandy"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "stars": 3209,
+      "lang": "Assembly",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT tr",
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "stars": 3113,
+      "lang": "TypeScript",
+      "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. T",
+      "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "stars": 2855,
+      "lang": "Swift",
+      "desc": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "stars": 1928,
+      "lang": "JavaScript",
+      "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, pro",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+    },
+    {
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 1800,
+      "lang": "C#",
+      "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Wi",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+    },
+    {
+      "name": "quartzdev666/windows-pdf-editor",
+      "stars": 1773,
+      "lang": "Python",
+      "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PD",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor"
+    }
+  ],
+  "fx": {
+    "date": "2026-11-27",
+    "rates": {
+      "CNY": 6.6544,
+      "EUR": 0.91266,
+      "GBP": 0.76211,
+      "JPY": 159.54
+    }
+  },
+  "crypto": {
+    "btc": 59562,
+    "btc_24h": -0.14725623563979667,
+    "eth": 1653.72,
+    "eth_24h": -0.018109054817078404
+  }
+}

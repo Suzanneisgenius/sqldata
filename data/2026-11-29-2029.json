@@ -1,0 +1,163 @@
+{
+  "utc": "2026-11-29T20:29:23+00:00",
+  "local": "2026-11-30T04:29:23+08:00",
+  "hn": [
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "score": 276,
+      "comments": 118,
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "hn": "https://news.ycombinator.com/item?id=50690685"
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "score": 149,
+      "comments": 56,
+      "url": "https://arxiv.org/abs/2611.27425",
+      "hn": "https://news.ycombinator.com/item?id=50689903"
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "score": 156,
+      "comments": 38,
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "hn": "https://news.ycombinator.com/item?id=50689816"
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "score": 105,
+      "comments": 50,
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "hn": "https://news.ycombinator.com/item?id=50690043"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "score": 525,
+      "comments": 267,
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "hn": "https://news.ycombinator.com/item?id=50686688"
+    },
+    {
+      "title": "Microplastics in household dust",
+      "score": 51,
+      "comments": 75,
+      "url": "https://idw-online.de/en/news881452",
+      "hn": "https://news.ycombinator.com/item?id=50690267"
+    },
+    {
+      "title": "Underrated reasons to be thankful VI",
+      "score": 38,
+      "comments": 4,
+      "url": "https://dynomight.net/thanks-6/",
+      "hn": "https://news.ycombinator.com/item?id=50690404"
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "score": 165,
+      "comments": 68,
+      "url": "https://github.com/abedegno/borland-reborn",
+      "hn": "https://news.ycombinator.com/item?id=50687448"
+    },
+    {
+      "title": "How the US Economy Works – an interactive map",
+      "score": 3,
+      "comments": 1,
+      "url": "https://economy.fogpier.com/",
+      "hn": "https://news.ycombinator.com/item?id=50691676"
+    },
+    {
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "score": 193,
+      "comments": 51,
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "hn": "https://news.ycombinator.com/item?id=50689389"
+    }
+  ],
+  "github": [
+    {
+      "name": "Marvisak/VIctory",
+      "stars": 14359,
+      "lang": "Rust",
+      "desc": "An attempt at running GTA VI on PC",
+      "url": "https://github.com/Marvisak/VIctory"
+    },
+    {
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "stars": 9022,
+      "lang": "Rust",
+      "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x144",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "stars": 3612,
+      "lang": "Assembly",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT tr",
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "name": "ProjectLeonida/mandy",
+      "stars": 3510,
+      "lang": "Python",
+      "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "url": "https://github.com/ProjectLeonida/mandy"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "stars": 3475,
+      "lang": "TypeScript",
+      "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. T",
+      "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "stars": 3401,
+      "lang": "Rust",
+      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Wind",
+      "url": "https://github.com/fxceless/victory-fork"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "stars": 3202,
+      "lang": "Swift",
+      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "stars": 2251,
+      "lang": "JavaScript",
+      "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, pro",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+    },
+    {
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 1821,
+      "lang": "C#",
+      "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Wi",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "stars": 1801,
+      "lang": "Python",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion ",
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    }
+  ],
+  "fx": {
+    "date": "2026-11-27",
+    "rates": {
+      "CNY": 6.6544,
+      "EUR": 0.91266,
+      "GBP": 0.76211,
+      "JPY": 159.54
+    }
+  },
+  "crypto": {
+    "btc": 60280,
+    "btc_24h": 1.6451583594797439,
+    "eth": 1664.23,
+    "eth_24h": 1.098056684916527
+  }
+}

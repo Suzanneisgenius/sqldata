@@ -1,0 +1,163 @@
+{
+  "utc": "2026-11-30T08:33:24+00:00",
+  "local": "2026-11-30T16:33:24+08:00",
+  "hn": [
+    {
+      "title": "Sudoku's Hidden Rule",
+      "score": 171,
+      "comments": 72,
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "hn": "https://news.ycombinator.com/item?id=50695539"
+    },
+    {
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "score": 66,
+      "comments": 15,
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "hn": "https://news.ycombinator.com/item?id=50676130"
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "score": 331,
+      "comments": 137,
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "hn": "https://news.ycombinator.com/item?id=50693649"
+    },
+    {
+      "title": "Post-quantum encryption adoption",
+      "score": 242,
+      "comments": 112,
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "hn": "https://news.ycombinator.com/item?id=50693569"
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "score": 395,
+      "comments": 89,
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "hn": "https://news.ycombinator.com/item?id=50689816"
+    },
+    {
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "score": 186,
+      "comments": 141,
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "hn": "https://news.ycombinator.com/item?id=50693701"
+    },
+    {
+      "title": "Self-hosted software development factory",
+      "score": 162,
+      "comments": 70,
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "hn": "https://news.ycombinator.com/item?id=50693617"
+    },
+    {
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "score": 88,
+      "comments": 25,
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "hn": "https://news.ycombinator.com/item?id=50693623"
+    },
+    {
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "score": 18,
+      "comments": 5,
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "hn": "https://news.ycombinator.com/item?id=50673375"
+    },
+    {
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "score": 136,
+      "comments": 86,
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "hn": "https://news.ycombinator.com/item?id=50635246"
+    }
+  ],
+  "github": [
+    {
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "stars": 9943,
+      "lang": "Rust",
+      "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x144",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "stars": 3870,
+      "lang": "TypeScript",
+      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a",
+      "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "stars": 3858,
+      "lang": "Python",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT tr",
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "stars": 3707,
+      "lang": "Swift",
+      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "stars": 3400,
+      "lang": "Rust",
+      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Wind",
+      "url": "https://github.com/fxceless/victory-fork"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "stars": 2529,
+      "lang": "Python",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion ",
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 1894,
+      "lang": "C#",
+      "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Wi",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+    },
+    {
+      "name": "quartzdev666/windows-pdf-editor",
+      "stars": 1844,
+      "lang": "Python",
+      "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PD",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor"
+    },
+    {
+      "name": "Codelab781/windows-clipboard-sync-manager",
+      "stars": 1823,
+      "lang": "C#",
+      "desc": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, ",
+      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager"
+    },
+    {
+      "name": "ZigZagBoi1/ScarlettPort",
+      "stars": 1765,
+      "lang": "Rust",
+      "desc": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU an",
+      "url": "https://github.com/ZigZagBoi1/ScarlettPort"
+    }
+  ],
+  "fx": {
+    "date": "2026-11-27",
+    "rates": {
+      "CNY": 6.6544,
+      "EUR": 0.91266,
+      "GBP": 0.76211,
+      "JPY": 159.54
+    }
+  },
+  "crypto": {
+    "btc": 59472,
+    "btc_24h": 1.0051977302420405,
+    "eth": 1658.86,
+    "eth_24h": 1.737795656607659
+  }
+}

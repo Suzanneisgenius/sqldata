@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-01T16:11:27+00:00",
+  "local": "2026-12-02T00:11:27+08:00",
+  "hn": [
+    {
+      "title": "Advent of Code 2026",
+      "score": 393,
+      "comments": 185,
+      "url": "https://adventofcode.com/2026",
+      "hn": "https://news.ycombinator.com/item?id=50714945"
+    },
+    {
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "score": 190,
+      "comments": 83,
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "hn": "https://news.ycombinator.com/item?id=50714812"
+    },
+    {
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "score": 94,
+      "comments": 40,
+      "url": "https://hugo0.com/micromorts",
+      "hn": "https://news.ycombinator.com/item?id=50715275"
+    },
+    {
+      "title": "Goals don't work. Rely on your values",
+      "score": 199,
+      "comments": 73,
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "hn": "https://news.ycombinator.com/item?id=50713342"
+    },
+    {
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "score": 129,
+      "comments": 48,
+      "url": "https://draftmux.raine.dev/",
+      "hn": "https://news.ycombinator.com/item?id=50713581"
+    },
+    {
+      "title": "Bob's Company",
+      "score": 374,
+      "comments": 210,
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "hn": "https://news.ycombinator.com/item?id=50712373"
+    },
+    {
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "score": 48,
+      "comments": 5,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "hn": "https://news.ycombinator.com/item?id=50681678"
+    },
+    {
+      "title": "Nuclear magnetic resonance on a single atom with a local probe",
+      "score": 49,
+      "comments": 4,
+      "url": "https://www.nature.com/articles/s41467-026-78801-5",
+      "hn": "https://news.ycombinator.com/item?id=50699056"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "score": 749,
+      "comments": 397,
+      "url": "https://cirg.org/statements/1/",
+      "hn": "https://news.ycombinator.com/item?id=50707834"
+    },
+    {
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "score": 594,
+      "comments": 446,
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "hn": "https://news.ycombinator.com/item?id=50707866"
+    }
+  ],
+  "github": [
+    {
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "stars": 11344,
+      "lang": "Rust",
+      "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x144",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "stars": 4487,
+      "lang": "Assembly",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT tr",
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "stars": 4454,
+      "lang": "TypeScript",
+      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a",
+      "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "stars": 4443,
+      "lang": "Swift",
+      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "stars": 3482,
+      "lang": "Python",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion ",
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "name": "QuixiAI/nvdriver",
+      "stars": 3115,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "name": "readmet3xt-lab/foxhound",
+      "stars": 2453,
+      "lang": "Rust",
+      "desc": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame",
+      "url": "https://github.com/readmet3xt-lab/foxhound"
+    },
+    {
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 2134,
+      "lang": "C#",
+      "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Wi",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+    },
+    {
+      "name": "quartzdev666/windows-pdf-editor",
+      "stars": 2114,
+      "lang": "Python",
+      "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PD",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor"
+    },
+    {
+      "name": "hollow-445/windows-keyboard-manager",
+      "stars": 2033,
+      "lang": "Haskell",
+      "desc": "Free open-source keyboard remapping software for Windows with custom layouts, programmable",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-01",
+    "rates": {
+      "CNY": 6.6646,
+      "EUR": 0.91684,
+      "GBP": 0.76596,
+      "JPY": 159.87
+    }
+  },
+  "crypto": {
+    "btc": 61008,
+    "btc_24h": 3.4915790295903575,
+    "eth": 1699.68,
+    "eth_24h": 3.965509466874604
+  }
+}

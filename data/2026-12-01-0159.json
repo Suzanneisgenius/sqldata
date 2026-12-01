@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-01T01:59:43+00:00",
+  "local": "2026-12-01T09:59:43+08:00",
+  "hn": [
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "score": 307,
+      "comments": 202,
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "hn": "https://news.ycombinator.com/item?id=50707834"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "score": 162,
+      "comments": 64,
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "hn": "https://news.ycombinator.com/item?id=50707904"
+    },
+    {
+      "title": "Best Buy will officially sell physical media in stores again",
+      "score": 149,
+      "comments": 86,
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "hn": "https://news.ycombinator.com/item?id=50707866"
+    },
+    {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "score": 304,
+      "comments": 118,
+      "url": "https://www.crowdgpt.net/",
+      "hn": "https://news.ycombinator.com/item?id=50705136"
+    },
+    {
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "score": 127,
+      "comments": 46,
+      "url": "https://usb2shell.com/",
+      "hn": "https://news.ycombinator.com/item?id=50706614"
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "score": 515,
+      "comments": 710,
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "hn": "https://news.ycombinator.com/item?id=50701252"
+    },
+    {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "score": 801,
+      "comments": 400,
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "hn": "https://news.ycombinator.com/item?id=50698903"
+    },
+    {
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "score": 43,
+      "comments": 12,
+      "url": "https://adventofpuzzles.io/",
+      "hn": "https://news.ycombinator.com/item?id=50708657"
+    },
+    {
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "score": 41,
+      "comments": 13,
+      "url": "https://bel.belfortlabs.com/",
+      "hn": "https://news.ycombinator.com/item?id=50707490"
+    },
+    {
+      "title": "We Must Pace the Frontier, Part 2",
+      "score": 367,
+      "comments": 747,
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "hn": "https://news.ycombinator.com/item?id=50699609"
+    }
+  ],
+  "github": [
+    {
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "stars": 10945,
+      "lang": "Rust",
+      "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x144",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "stars": 4229,
+      "lang": "Assembly",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT tr",
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "stars": 4142,
+      "lang": "TypeScript",
+      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a",
+      "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "stars": 4124,
+      "lang": "Swift",
+      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "stars": 3329,
+      "lang": "Python",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion ",
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 2160,
+      "lang": "C#",
+      "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Wi",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+    },
+    {
+      "name": "quartzdev666/windows-pdf-editor",
+      "stars": 2139,
+      "lang": "Python",
+      "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PD",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor"
+    },
+    {
+      "name": "hollow-445/windows-keyboard-manager",
+      "stars": 2062,
+      "lang": "Haskell",
+      "desc": "Free open-source keyboard remapping software for Windows with custom layouts, programmable",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager"
+    },
+    {
+      "name": "Quill400/windows-image-viewer",
+      "stars": 2039,
+      "lang": "C++",
+      "desc": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optio",
+      "url": "https://github.com/Quill400/windows-image-viewer"
+    },
+    {
+      "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "stars": 2010,
+      "lang": "C++",
+      "desc": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, mac",
+      "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm"
+    }
+  ],
+  "fx": {
+    "date": "2026-11-30",
+    "rates": {
+      "CNY": 6.6525,
+      "EUR": 0.91794,
+      "GBP": 0.76639,
+      "JPY": 159.64
+    }
+  },
+  "crypto": {
+    "btc": 59354,
+    "btc_24h": -0.950112265736125,
+    "eth": 1658.39,
+    "eth_24h": 0.35820495873931407
+  }
+}

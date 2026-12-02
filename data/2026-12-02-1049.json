@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-02T10:49:58+00:00",
+  "local": "2026-12-02T18:49:58+08:00",
+  "hn": [
+    {
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "score": 137,
+      "comments": 29,
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "hn": "https://news.ycombinator.com/item?id=50726701"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "score": 1504,
+      "comments": 602,
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "hn": "https://news.ycombinator.com/item?id=50718402"
+    },
+    {
+      "title": "TinyGo 0.45.0",
+      "score": 176,
+      "comments": 16,
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "hn": "https://news.ycombinator.com/item?id=50724771"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "score": 236,
+      "comments": 126,
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "hn": "https://news.ycombinator.com/item?id=50724017"
+    },
+    {
+      "title": "Minimal dark mode styles for Hacker News",
+      "score": 52,
+      "comments": 39,
+      "url": "https://antonz.org/hn-dark-mode/",
+      "hn": "https://news.ycombinator.com/item?id=50726147"
+    },
+    {
+      "title": "OpenMono: The open-source mono font",
+      "score": 195,
+      "comments": 58,
+      "url": "https://openmono.com/",
+      "hn": "https://news.ycombinator.com/item?id=50724381"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "score": 546,
+      "comments": 596,
+      "url": "https://adventofcode.com/",
+      "hn": "https://news.ycombinator.com/item?id=50698717"
+    },
+    {
+      "title": "Paprika Powers This Village in Serbia",
+      "score": 60,
+      "comments": 20,
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "hn": "https://news.ycombinator.com/item?id=50690049"
+    },
+    {
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "score": 273,
+      "comments": 96,
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "hn": "https://news.ycombinator.com/item?id=50720734"
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "score": 603,
+      "comments": 138,
+      "url": "https://astral.sh/blog/ty-1.0",
+      "hn": "https://news.ycombinator.com/item?id=50717444"
+    }
+  ],
+  "github": [
+    {
+      "name": "QuixiAI/nvdriver",
+      "stars": 4812,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "stars": 3860,
+      "lang": "Python",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion ",
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "name": "readmet3xt-lab/foxhound",
+      "stars": 3023,
+      "lang": "Rust",
+      "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D",
+      "url": "https://github.com/readmet3xt-lab/foxhound"
+    },
+    {
+      "name": "sol1560/Captae",
+      "stars": 1731,
+      "lang": "Rust",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension ",
+      "url": "https://github.com/sol1560/Captae"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "stars": 1662,
+      "lang": "Go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "stars": 1628,
+      "lang": "Rust",
+      "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-lin",
+      "url": "https://github.com/beautifulrem/tdl-next"
+    },
+    {
+      "name": "DoubleGhosty/cool_fox",
+      "stars": 1249,
+      "lang": "Rust",
+      "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan ",
+      "url": "https://github.com/DoubleGhosty/cool_fox"
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "stars": 1189,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/lobomfz/VIctory-xmem"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "stars": 1161,
+      "lang": "TypeScript",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one reco",
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "name": "gokayfem/glsl-studies",
+      "stars": 1090,
+      "lang": "GLSL",
+      "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fu",
+      "url": "https://github.com/gokayfem/glsl-studies"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-01",
+    "rates": {
+      "CNY": 6.6646,
+      "EUR": 0.91684,
+      "GBP": 0.76596,
+      "JPY": 159.87
+    }
+  },
+  "crypto": {
+    "btc": 59552,
+    "btc_24h": -2.764613285017327,
+    "eth": 1663.79,
+    "eth_24h": -2.7149566102016687
+  }
+}

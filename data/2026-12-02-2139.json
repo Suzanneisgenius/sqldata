@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-02T21:39:16+00:00",
+  "local": "2026-12-03T05:39:16+08:00",
+  "hn": [
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "score": 1261,
+      "comments": 743,
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "hn": "https://news.ycombinator.com/item?id=50730738"
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "score": 149,
+      "comments": 37,
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "hn": "https://news.ycombinator.com/item?id=50735572"
+    },
+    {
+      "title": "What to Make of the NSA Advisory",
+      "score": 240,
+      "comments": 79,
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "hn": "https://news.ycombinator.com/item?id=50734452"
+    },
+    {
+      "title": "Apple honors Warren Buffett on their homepage",
+      "score": 227,
+      "comments": 74,
+      "url": "https://www.apple.com",
+      "hn": "https://news.ycombinator.com/item?id=50732263"
+    },
+    {
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "score": 117,
+      "comments": 63,
+      "url": "https://8e9f.github.io/amber_eye/",
+      "hn": "https://news.ycombinator.com/item?id=50733552"
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "score": 15,
+      "comments": 0,
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "hn": "https://news.ycombinator.com/item?id=50736464"
+    },
+    {
+      "title": "Zig gets improved float parser/formatter",
+      "score": 107,
+      "comments": 21,
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "hn": "https://news.ycombinator.com/item?id=50733624"
+    },
+    {
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "score": 189,
+      "comments": 549,
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "hn": "https://news.ycombinator.com/item?id=50730556"
+    },
+    {
+      "title": "Truss: A programming language optimized for agent-written software",
+      "score": 68,
+      "comments": 38,
+      "url": "https://github.com/finiteloop/truss",
+      "hn": "https://news.ycombinator.com/item?id=50733838"
+    },
+    {
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "score": 40,
+      "comments": 4,
+      "url": "https://www.openssh.org/pq.html",
+      "hn": "https://news.ycombinator.com/item?id=50734745"
+    }
+  ],
+  "github": [
+    {
+      "name": "QuixiAI/nvdriver",
+      "stars": 5545,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "stars": 4046,
+      "lang": "Python",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion ",
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "name": "readmet3xt-lab/foxhound",
+      "stars": 3234,
+      "lang": "Rust",
+      "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D",
+      "url": "https://github.com/readmet3xt-lab/foxhound"
+    },
+    {
+      "name": "sol1560/Captae",
+      "stars": 1767,
+      "lang": "Rust",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension ",
+      "url": "https://github.com/sol1560/Captae"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "stars": 1754,
+      "lang": "Go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "stars": 1745,
+      "lang": "Rust",
+      "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-lin",
+      "url": "https://github.com/beautifulrem/tdl-next"
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "stars": 1494,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/lobomfz/VIctory-xmem"
+    },
+    {
+      "name": "DoubleGhosty/cool_fox",
+      "stars": 1276,
+      "lang": "Rust",
+      "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan ",
+      "url": "https://github.com/DoubleGhosty/cool_fox"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "stars": 1161,
+      "lang": "TypeScript",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one reco",
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "name": "gokayfem/glsl-studies",
+      "stars": 1115,
+      "lang": "GLSL",
+      "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fu",
+      "url": "https://github.com/gokayfem/glsl-studies"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-02",
+    "rates": {
+      "CNY": 6.6605,
+      "EUR": 0.92115,
+      "GBP": 0.7681,
+      "JPY": 161.36
+    }
+  },
+  "crypto": {
+    "btc": 59126,
+    "btc_24h": -1.9143304395092042,
+    "eth": 1657.53,
+    "eth_24h": -1.25319055267652
+  }
+}

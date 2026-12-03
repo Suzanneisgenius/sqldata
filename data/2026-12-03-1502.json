@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-03T15:02:46+00:00",
+  "local": "2026-12-03T23:02:46+08:00",
+  "hn": [
+    {
+      "title": "Stop It. Just Stop It",
+      "score": 660,
+      "comments": 326,
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "hn": "https://news.ycombinator.com/item?id=50744748"
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "score": 293,
+      "comments": 165,
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "hn": "https://news.ycombinator.com/item?id=50744609"
+    },
+    {
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "score": 26,
+      "comments": 5,
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "hn": "https://news.ycombinator.com/item?id=50746447"
+    },
+    {
+      "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+      "score": 52,
+      "comments": 35,
+      "url": "https://github.com/hyscaler/HyScribe",
+      "hn": "https://news.ycombinator.com/item?id=50744619"
+    },
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "score": 2497,
+      "comments": 1204,
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "hn": "https://news.ycombinator.com/item?id=50730738"
+    },
+    {
+      "title": "All Software Sucks",
+      "score": 66,
+      "comments": 51,
+      "url": "https://harmful.cat-v.org/software/",
+      "hn": "https://news.ycombinator.com/item?id=50745164"
+    },
+    {
+      "title": "Anatomy of an AI Kill Chain",
+      "score": 362,
+      "comments": 267,
+      "url": "https://ai-killchain.airwars.org",
+      "hn": "https://news.ycombinator.com/item?id=50742477"
+    },
+    {
+      "title": "Workers' share of economic pie has slid to less than 50%",
+      "score": 122,
+      "comments": 81,
+      "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+      "hn": "https://news.ycombinator.com/item?id=50745275"
+    },
+    {
+      "title": "Transferring Human Thoughts into Qwen",
+      "score": 41,
+      "comments": 9,
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "hn": "https://news.ycombinator.com/item?id=50745210"
+    },
+    {
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "score": 134,
+      "comments": 43,
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "hn": "https://news.ycombinator.com/item?id=50742379"
+    }
+  ],
+  "github": [
+    {
+      "name": "QuixiAI/nvdriver",
+      "stars": 6088,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "name": "wrong-nebula/forma",
+      "stars": 3412,
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "stars": 1980,
+      "lang": "Go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "stars": 1857,
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "stars": 1730,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/lobomfz/VIctory-xmem"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "stars": 1159,
+      "lang": "TypeScript",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one reco",
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "name": "gokayfem/glsl-studies",
+      "stars": 1146,
+      "lang": "GLSL",
+      "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fu",
+      "url": "https://github.com/gokayfem/glsl-studies"
+    },
+    {
+      "name": "ZiZc3/VI-Patch",
+      "stars": 1135,
+      "lang": "C",
+      "desc": "VI patches for PS5",
+      "url": "https://github.com/ZiZc3/VI-Patch"
+    },
+    {
+      "name": "eikkapine/jaxe",
+      "stars": 1067,
+      "lang": "Rust",
+      "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+      "url": "https://github.com/eikkapine/jaxe"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1047,
+      "lang": "HTML",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-03",
+    "rates": {
+      "CNY": 6.6587,
+      "EUR": 0.92362,
+      "GBP": 0.7703,
+      "JPY": 160.35
+    }
+  },
+  "crypto": {
+    "btc": 52680,
+    "btc_24h": -11.340088380409593,
+    "eth": 1565.0,
+    "eth_24h": -6.072668044563472
+  }
+}

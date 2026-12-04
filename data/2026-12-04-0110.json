@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-04T01:10:03+00:00",
+  "local": "2026-12-04T09:10:03+08:00",
+  "hn": [
+    {
+      "title": "Prelude 9B open European model",
+      "score": 799,
+      "comments": 196,
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "hn": "https://news.ycombinator.com/item?id=50749376"
+    },
+    {
+      "title": "NixOS 26.11",
+      "score": 352,
+      "comments": 149,
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "hn": "https://news.ycombinator.com/item?id=50751083"
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "score": 164,
+      "comments": 37,
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "hn": "https://news.ycombinator.com/item?id=50751970"
+    },
+    {
+      "title": "How Far Behind Are Open-Weight Models?",
+      "score": 496,
+      "comments": 415,
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "hn": "https://news.ycombinator.com/item?id=50748168"
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "score": 202,
+      "comments": 130,
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "hn": "https://news.ycombinator.com/item?id=50752861"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "score": 610,
+      "comments": 227,
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "hn": "https://news.ycombinator.com/item?id=50749139"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "score": 283,
+      "comments": 48,
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "hn": "https://news.ycombinator.com/item?id=50750276"
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "score": 745,
+      "comments": 404,
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "hn": "https://news.ycombinator.com/item?id=50744609"
+    },
+    {
+      "title": "Laravel for COBOL",
+      "score": 370,
+      "comments": 118,
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "hn": "https://news.ycombinator.com/item?id=50748433"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "score": 397,
+      "comments": 144,
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "hn": "https://news.ycombinator.com/item?id=50747624"
+    }
+  ],
+  "github": [
+    {
+      "name": "wrong-nebula/forma",
+      "stars": 5144,
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "stars": 2210,
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "stars": 2032,
+      "lang": "Go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "stars": 1868,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/lobomfz/VIctory-xmem"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "stars": 1160,
+      "lang": "TypeScript",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one reco",
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1089,
+      "lang": "HTML",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "stars": 1048,
+      "lang": "C",
+      "desc": "",
+      "url": "https://github.com/EchoStretch/kstuff-ng"
+    },
+    {
+      "name": "antfu/img-auto-parallax",
+      "stars": 836,
+      "lang": "TypeScript",
+      "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effect",
+      "url": "https://github.com/antfu/img-auto-parallax"
+    },
+    {
+      "name": "wespreadjam/openaeo",
+      "stars": 817,
+      "lang": "Python",
+      "desc": "",
+      "url": "https://github.com/wespreadjam/openaeo"
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "stars": 793,
+      "lang": "Go",
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-03",
+    "rates": {
+      "CNY": 6.6587,
+      "EUR": 0.92362,
+      "GBP": 0.7703,
+      "JPY": 160.35
+    }
+  },
+  "crypto": {
+    "btc": 53323,
+    "btc_24h": -9.97500625552306,
+    "eth": 1617.54,
+    "eth_24h": -2.488917501694199
+  }
+}

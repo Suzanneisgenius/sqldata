@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-04T20:48:51+00:00",
+  "local": "2026-12-05T04:48:51+08:00",
+  "hn": [
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "score": 542,
+      "comments": 355,
+      "url": "https://an.dywa.ng/ecc.html",
+      "hn": "https://news.ycombinator.com/item?id=50762585"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "score": 165,
+      "comments": 79,
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "hn": "https://news.ycombinator.com/item?id=50764475"
+    },
+    {
+      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "score": 116,
+      "comments": 33,
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "hn": "https://news.ycombinator.com/item?id=50764364"
+    },
+    {
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "score": 167,
+      "comments": 103,
+      "url": "https://blesswrong.com",
+      "hn": "https://news.ycombinator.com/item?id=50764235"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "score": 250,
+      "comments": 104,
+      "url": "https://cleanyour.tv",
+      "hn": "https://news.ycombinator.com/item?id=50762368"
+    },
+    {
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "score": 91,
+      "comments": 35,
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "hn": "https://news.ycombinator.com/item?id=50764602"
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "score": 44,
+      "comments": 12,
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "hn": "https://news.ycombinator.com/item?id=50765700"
+    },
+    {
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "score": 72,
+      "comments": 12,
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "hn": "https://news.ycombinator.com/item?id=50764816"
+    },
+    {
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "score": 121,
+      "comments": 36,
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "hn": "https://news.ycombinator.com/item?id=50763308"
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "score": 151,
+      "comments": 70,
+      "url": "https://github.com/weavon/weavon",
+      "hn": "https://news.ycombinator.com/item?id=50762625"
+    }
+  ],
+  "github": [
+    {
+      "name": "wrong-nebula/forma",
+      "stars": 7490,
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "stars": 3098,
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "stars": 2280,
+      "lang": "Go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "stars": 2064,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/lobomfz/VIctory-xmem"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "stars": 1336,
+      "lang": "Python",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a sing",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1211,
+      "lang": "HTML",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "stars": 1161,
+      "lang": "TypeScript",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one reco",
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "stars": 1096,
+      "lang": "C",
+      "desc": "",
+      "url": "https://github.com/EchoStretch/kstuff-ng"
+    },
+    {
+      "name": "DEEIX-AI/cpui",
+      "stars": 950,
+      "lang": "Rust",
+      "desc": "Native desktop apps in Rust, rendered on the CPU.",
+      "url": "https://github.com/DEEIX-AI/cpui"
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "stars": 940,
+      "lang": "Go",
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-04",
+    "rates": {
+      "CNY": 6.6706,
+      "EUR": 0.92584,
+      "GBP": 0.77227,
+      "JPY": 161.05
+    }
+  },
+  "crypto": {
+    "btc": 47964,
+    "btc_24h": -7.71250055089117,
+    "eth": 1524.39,
+    "eth_24h": -5.036235261898052
+  }
+}

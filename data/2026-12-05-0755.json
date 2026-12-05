@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-05T07:55:38+00:00",
+  "local": "2026-12-05T15:55:38+08:00",
+  "hn": [
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "score": 499,
+      "comments": 206,
+      "url": "https://echo.ls/dots-cwc/",
+      "hn": "https://news.ycombinator.com/item?id=50768834"
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "score": 72,
+      "comments": 21,
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "hn": "https://news.ycombinator.com/item?id=50770294"
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "score": 62,
+      "comments": 22,
+      "url": "https://bspicesim.com/",
+      "hn": "https://news.ycombinator.com/item?id=50770393"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "score": 865,
+      "comments": 599,
+      "url": "https://an.dywa.ng/ecc.html",
+      "hn": "https://news.ycombinator.com/item?id=50762585"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "score": 173,
+      "comments": 97,
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "hn": "https://news.ycombinator.com/item?id=50769342"
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "score": 170,
+      "comments": 25,
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "hn": "https://news.ycombinator.com/item?id=50767519"
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "score": 69,
+      "comments": 49,
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "hn": "https://news.ycombinator.com/item?id=50769052"
+    },
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "score": 230,
+      "comments": 92,
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "hn": "https://news.ycombinator.com/item?id=50767789"
+    },
+    {
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "score": 97,
+      "comments": 42,
+      "url": "https://tinybrowser.ericc.ch/",
+      "hn": "https://news.ycombinator.com/item?id=50769304"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "score": 502,
+      "comments": 169,
+      "url": "https://cleanyour.tv",
+      "hn": "https://news.ycombinator.com/item?id=50762368"
+    }
+  ],
+  "github": [
+    {
+      "name": "wrong-nebula/forma",
+      "stars": 8210,
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "stars": 3387,
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "stars": 1498,
+      "lang": "Python",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a sing",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1233,
+      "lang": "HTML",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "stars": 1162,
+      "lang": "TypeScript",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one reco",
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "stars": 1127,
+      "lang": "C",
+      "desc": "",
+      "url": "https://github.com/EchoStretch/kstuff-ng"
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "stars": 991,
+      "lang": "Go",
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "stars": 950,
+      "lang": "-",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "name": "wespreadjam/openaeo",
+      "stars": 923,
+      "lang": "Python",
+      "desc": "",
+      "url": "https://github.com/wespreadjam/openaeo"
+    },
+    {
+      "name": "antfu/img-auto-parallax",
+      "stars": 901,
+      "lang": "TypeScript",
+      "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effect",
+      "url": "https://github.com/antfu/img-auto-parallax"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-04",
+    "rates": {
+      "CNY": 6.6706,
+      "EUR": 0.92584,
+      "GBP": 0.77227,
+      "JPY": 161.05
+    }
+  },
+  "crypto": {
+    "btc": 44784,
+    "btc_24h": -10.98143711310026,
+    "eth": 1406.74,
+    "eth_24h": -8.49671803121809
+  }
+}

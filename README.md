@@ -2,8 +2,8 @@
 
 Twice-daily snapshot of Hacker News, new GitHub repos, FX rates and crypto, refreshed automatically by GitHub Actions (08:17 / 20:17 Asia/Shanghai).
 
-**Last updated:** 2026-12-05 15:55 (UTC+8) · `2026-12-05 07:55Z`  
-**Stats:** 60 snapshots · 31 days tracked · current streak 31 day(s) · since 2026-11-05
+**Last updated:** 2026-12-06 04:28 (UTC+8) · `2026-12-05 20:28Z`  
+**Stats:** 61 snapshots · 31 days tracked · current streak 31 day(s) · since 2026-11-05
 
 📈 **Daily trending digest:** [TRENDING.md](TRENDING.md) · archive in `trending/` · a GitHub Issue is opened every morning
 
@@ -11,8 +11,8 @@ Twice-daily snapshot of Hacker News, new GitHub repos, FX rates and crypto, refr
 
 | Pair | Value | | Asset | USD | 24h |
 |---|---:|---|---|---:|---:|
-| USD/CNY | 6.6706 | | BTC | 44,784 | -11.0% |
-| USD/EUR | 0.9258 | | ETH | 1,407 | -8.5% |
+| USD/CNY | 6.6706 | | BTC | 43,358 | -9.8% |
+| USD/EUR | 0.9258 | | ETH | 1,320 | -13.4% |
 | USD/JPY | 161.05 | | | | |
 | USD/GBP | 0.7723 | | | | |
 
@@ -22,31 +22,31 @@ FX reference date (ECB): 2026-12-04 · history in `data/fx-history.csv`
 
 | # | Story | Points | Comments |
 |---:|---|---:|---:|
-| 1 | [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) | 499 | [206](https://news.ycombinator.com/item?id=50768834) |
-| 2 | [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f) | 72 | [21](https://news.ycombinator.com/item?id=50770294) |
-| 3 | [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/) | 62 | [22](https://news.ycombinator.com/item?id=50770393) |
-| 4 | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) | 865 | [599](https://news.ycombinator.com/item?id=50762585) |
-| 5 | [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) | 173 | [97](https://news.ycombinator.com/item?id=50769342) |
-| 6 | [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) | 170 | [25](https://news.ycombinator.com/item?id=50767519) |
-| 7 | [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench) | 69 | [49](https://news.ycombinator.com/item?id=50769052) |
-| 8 | [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) | 230 | [92](https://news.ycombinator.com/item?id=50767789) |
-| 9 | [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/) | 97 | [42](https://news.ycombinator.com/item?id=50769304) |
-| 10 | [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) | 502 | [169](https://news.ycombinator.com/item?id=50762368) |
+| 1 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | 491 | [410](https://news.ycombinator.com/item?id=50775641) |
+| 2 | [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) | 68 | [4](https://news.ycombinator.com/item?id=50776787) |
+| 3 | [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) | 203 | [69](https://news.ycombinator.com/item?id=50774578) |
+| 4 | [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) | 444 | [221](https://news.ycombinator.com/item?id=50772977) |
+| 5 | [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) | 700 | [337](https://news.ycombinator.com/item?id=50770970) |
+| 6 | [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) | 57 | [19](https://news.ycombinator.com/item?id=50775795) |
+| 7 | [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626) | 171 | [170](https://news.ycombinator.com/item?id=50773224) |
+| 8 | [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442) | 76 | [26](https://news.ycombinator.com/item?id=50773867) |
+| 9 | [Reinforcement Learning from Verifiable Rewards (eBook)](https://rlvrbook.com/) | 79 | [3](https://news.ycombinator.com/item?id=50773827) |
+| 10 | [OpenEMR Electronic Health Record Platform Under Siege](https://www.vulncheck.com/blog/openemr-under-siege) | 103 | [34](https://news.ycombinator.com/item?id=50772881) |
 
 ## GitHub · Hottest repos created in the last 7 days
 
 | # | Repo | Stars | Lang | Description |
 |---:|---|---:|---|---|
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 8,210 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng |
-| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 3,387 | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated a |
-| 3 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | 1,498 | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a sing |
-| 4 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 1,233 | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） |
-| 5 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 1,162 | TypeScript | Open-source market event engine. Solana, Robinhood Chain, and file imports become one reco |
-| 6 | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | 1,127 | C |  |
-| 7 | [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | 991 | Go | 去你妈的限速，百度网盘不限速下载！ |
-| 8 | [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) | 950 | - |  |
-| 9 | [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo) | 923 | Python |  |
-| 10 | [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) | 901 | TypeScript | An <img> drop-in WebComponent that brings any photo to life with depth and parallax effect |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 9,482 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng |
+| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 3,664 | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated a |
+| 3 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | 1,627 | Python | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a sing |
+| 4 | [openai/mcpfs](https://github.com/openai/mcpfs) | 1,330 | Rust | MCP Filesystem Tools |
+| 5 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 1,253 | HTML | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） |
+| 6 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 1,162 | TypeScript | Open-source market event engine. Solana, Robinhood Chain, and file imports become one reco |
+| 7 | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | 1,158 | C |  |
+| 8 | [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | 1,098 | Go | 去你妈的限速，百度网盘不限速下载！ |
+| 9 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | 1,051 | Python | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, ev |
+| 10 | [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) | 1,021 | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer sourc |
 
 ---
 Raw snapshots live in `data/` (one JSON per run). Script: `scripts/update.py`.

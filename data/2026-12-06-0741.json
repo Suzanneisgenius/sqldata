@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-06T07:41:34+00:00",
+  "local": "2026-12-06T15:41:34+08:00",
+  "hn": [
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "score": 59,
+      "comments": 13,
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "hn": "https://news.ycombinator.com/item?id=50781297"
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "score": 165,
+      "comments": 38,
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "hn": "https://news.ycombinator.com/item?id=50780836"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "score": 1066,
+      "comments": 720,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "hn": "https://news.ycombinator.com/item?id=50775641"
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "score": 109,
+      "comments": 35,
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "hn": "https://news.ycombinator.com/item?id=50780204"
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "score": 267,
+      "comments": 86,
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "hn": "https://news.ycombinator.com/item?id=50779419"
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "score": 156,
+      "comments": 51,
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "hn": "https://news.ycombinator.com/item?id=50778976"
+    },
+    {
+      "title": "Open Music Theory",
+      "score": 119,
+      "comments": 22,
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "hn": "https://news.ycombinator.com/item?id=50780145"
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "score": 275,
+      "comments": 52,
+      "url": "https://www.openbridge.no",
+      "hn": "https://news.ycombinator.com/item?id=50778049"
+    },
+    {
+      "title": "Two-Photon Mesoscope",
+      "score": 40,
+      "comments": 3,
+      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+      "hn": "https://news.ycombinator.com/item?id=50727227"
+    },
+    {
+      "title": "Pioneer Head Unit Animations",
+      "score": 15,
+      "comments": 4,
+      "url": "https://github.com/youxufkhan/carozerra",
+      "hn": "https://news.ycombinator.com/item?id=50781172"
+    }
+  ],
+  "github": [
+    {
+      "name": "wrong-nebula/forma",
+      "stars": 10307,
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "stars": 3895,
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "gamingwithhomie/larp",
+      "stars": 3158,
+      "lang": "HLSL",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer sourc",
+      "url": "https://github.com/gamingwithhomie/larp"
+    },
+    {
+      "name": "openai/mcpfs",
+      "stars": 2000,
+      "lang": "Rust",
+      "desc": "MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "stars": 1661,
+      "lang": "Python",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a sing",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1271,
+      "lang": "HTML",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "stars": 1227,
+      "lang": "-",
+      "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Clau",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+    },
+    {
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "stars": 1209,
+      "lang": "-",
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. ",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "stars": 1206,
+      "lang": "Go",
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "stars": 1184,
+      "lang": "C",
+      "desc": "",
+      "url": "https://github.com/EchoStretch/kstuff-ng"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-04",
+    "rates": {
+      "CNY": 6.6706,
+      "EUR": 0.92584,
+      "GBP": 0.77227,
+      "JPY": 161.05
+    }
+  },
+  "crypto": {
+    "btc": 43878,
+    "btc_24h": -2.1465137081532584,
+    "eth": 1394.94,
+    "eth_24h": -1.0386658483231759
+  }
+}

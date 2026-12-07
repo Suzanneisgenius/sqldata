@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-07T08:23:34+00:00",
+  "local": "2026-12-07T16:23:34+08:00",
+  "hn": [
+    {
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "score": 877,
+      "comments": 309,
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "hn": "https://news.ycombinator.com/item?id=50784883"
+    },
+    {
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "score": 359,
+      "comments": 209,
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "hn": "https://news.ycombinator.com/item?id=50790089"
+    },
+    {
+      "title": "Hardware design rules you should never break",
+      "score": 144,
+      "comments": 43,
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "hn": "https://news.ycombinator.com/item?id=50753954"
+    },
+    {
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "score": 127,
+      "comments": 90,
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "hn": "https://news.ycombinator.com/item?id=50790598"
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "score": 405,
+      "comments": 84,
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "hn": "https://news.ycombinator.com/item?id=50790743"
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "score": 89,
+      "comments": 41,
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "hn": "https://news.ycombinator.com/item?id=50790663"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "score": 295,
+      "comments": 287,
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "hn": "https://news.ycombinator.com/item?id=50787397"
+    },
+    {
+      "title": "Visited Links Are Purple",
+      "score": 53,
+      "comments": 21,
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "hn": "https://news.ycombinator.com/item?id=50760568"
+    },
+    {
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "score": 512,
+      "comments": 79,
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "hn": "https://news.ycombinator.com/item?id=50785014"
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "score": 171,
+      "comments": 47,
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "hn": "https://news.ycombinator.com/item?id=50788025"
+    }
+  ],
+  "github": [
+    {
+      "name": "wrong-nebula/forma",
+      "stars": 11798,
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "larpcity/larp",
+      "stars": 6984,
+      "lang": "HLSL",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer sourc",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "stars": 4668,
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "openai/mcpfs",
+      "stars": 2723,
+      "lang": "Rust",
+      "desc": "MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "stars": 1752,
+      "lang": "Python",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a sing",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "stars": 1580,
+      "lang": "-",
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. ",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1311,
+      "lang": "HTML",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 1277,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "seeARMS/keystone",
+      "stars": 1228,
+      "lang": "Python",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, ev",
+      "url": "https://github.com/seeARMS/keystone"
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "stars": 1144,
+      "lang": "-",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-04",
+    "rates": {
+      "CNY": 6.6706,
+      "EUR": 0.92584,
+      "GBP": 0.77227,
+      "JPY": 161.05
+    }
+  },
+  "crypto": {
+    "btc": 48069,
+    "btc_24h": 9.576769829624169,
+    "eth": 1495.8,
+    "eth_24h": 7.111604136280741
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-08T01:58:04+00:00",
+  "local": "2026-12-08T09:58:04+08:00",
+  "hn": [
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "score": 385,
+      "comments": 84,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "hn": "https://news.ycombinator.com/item?id=50800677"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "score": 659,
+      "comments": 78,
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "hn": "https://news.ycombinator.com/item?id=50798828"
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "score": 155,
+      "comments": 35,
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "hn": "https://news.ycombinator.com/item?id=50800830"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "score": 252,
+      "comments": 88,
+      "url": "https://cohere.com/blog/transcribe-2",
+      "hn": "https://news.ycombinator.com/item?id=50799662"
+    },
+    {
+      "title": "Beyond the Theorem Economy",
+      "score": 42,
+      "comments": 11,
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "hn": "https://news.ycombinator.com/item?id=50802424"
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "score": 448,
+      "comments": 262,
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "hn": "https://news.ycombinator.com/item?id=50797510"
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "score": 337,
+      "comments": 329,
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "hn": "https://news.ycombinator.com/item?id=50797973"
+    },
+    {
+      "title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "score": 40,
+      "comments": 10,
+      "url": "https://www.cbc.ca/lite/story/9.7447059",
+      "hn": "https://news.ycombinator.com/item?id=50780079"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "score": 174,
+      "comments": 161,
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "hn": "https://news.ycombinator.com/item?id=50796504"
+    },
+    {
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "score": 287,
+      "comments": 179,
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "hn": "https://news.ycombinator.com/item?id=50797321"
+    }
+  ],
+  "github": [
+    {
+      "name": "wrong-nebula/sculta",
+      "stars": 12806,
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "name": "larpcity/larp",
+      "stars": 9446,
+      "lang": "HLSL",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer sourc",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "stars": 5118,
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 2477,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "stars": 1821,
+      "lang": "Python",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a sing",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "stars": 1612,
+      "lang": "C++",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "stars": 1499,
+      "lang": "JavaScript",
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "name": "google-deepmind/formal-papers",
+      "stars": 1285,
+      "lang": "Lean",
+      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lea",
+      "url": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "stars": 1186,
+      "lang": "-",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "name": "RX-003/g1-multiline-research",
+      "stars": 1091,
+      "lang": "Python",
+      "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "url": "https://github.com/RX-003/g1-multiline-research"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-07",
+    "rates": {
+      "CNY": 6.6657,
+      "EUR": 0.92039,
+      "GBP": 0.77009,
+      "JPY": 160.43
+    }
+  },
+  "crypto": {
+    "btc": 46836,
+    "btc_24h": 0.7330051928069832,
+    "eth": 1428.82,
+    "eth_24h": -0.9661926002825503
+  }
+}

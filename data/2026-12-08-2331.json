@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-08T23:31:41+00:00",
+  "local": "2026-12-09T07:31:41+08:00",
+  "hn": [
+    {
+      "title": "After the Lead Detonation in Iowa",
+      "score": 210,
+      "comments": 100,
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "hn": "https://news.ycombinator.com/item?id=50814491"
+    },
+    {
+      "title": "Nano Banana 3",
+      "score": 754,
+      "comments": 371,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "hn": "https://news.ycombinator.com/item?id=50810966"
+    },
+    {
+      "title": "Vega",
+      "score": 233,
+      "comments": 52,
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "hn": "https://news.ycombinator.com/item?id=50813095"
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "score": 123,
+      "comments": 30,
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "hn": "https://news.ycombinator.com/item?id=50813672"
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "score": 589,
+      "comments": 445,
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "hn": "https://news.ycombinator.com/item?id=50809071"
+    },
+    {
+      "title": "State of AI, 2026",
+      "score": 260,
+      "comments": 99,
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "hn": "https://news.ycombinator.com/item?id=50810899"
+    },
+    {
+      "title": "The New Autodidacts",
+      "score": 81,
+      "comments": 44,
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "hn": "https://news.ycombinator.com/item?id=50804628"
+    },
+    {
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "score": 163,
+      "comments": 52,
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "hn": "https://news.ycombinator.com/item?id=50810573"
+    },
+    {
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "score": 57,
+      "comments": 46,
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "hn": "https://news.ycombinator.com/item?id=50773150"
+    },
+    {
+      "title": "Local LLM development is here?",
+      "score": 207,
+      "comments": 236,
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "hn": "https://news.ycombinator.com/item?id=50806994"
+    }
+  ],
+  "github": [
+    {
+      "name": "wrong-nebula/sculta",
+      "stars": 13930,
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "name": "larpcity/larp",
+      "stars": 11933,
+      "lang": "HLSL",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer sourc",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "stars": 5740,
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 3548,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "stars": 2353,
+      "lang": "C++",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "stars": 1933,
+      "lang": "JavaScript",
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "stars": 1872,
+      "lang": "Python",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a sing",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "google-deepmind/formal-papers",
+      "stars": 1401,
+      "lang": "Lean",
+      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lea",
+      "url": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+      "name": "atomsprout/vphone-windows",
+      "stars": 1280,
+      "lang": "PowerShell",
+      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-",
+      "url": "https://github.com/atomsprout/vphone-windows"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "stars": 1259,
+      "lang": "Python",
+      "desc": "",
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-08",
+    "rates": {
+      "CNY": 6.6735,
+      "EUR": 0.922,
+      "GBP": 0.76978,
+      "JPY": 160.66
+    }
+  },
+  "crypto": {
+    "btc": 47394,
+    "btc_24h": -1.2215302392934069,
+    "eth": 1432.94,
+    "eth_24h": -1.7240542421195721
+  }
+}

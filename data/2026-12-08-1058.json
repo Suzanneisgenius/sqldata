@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-08T10:58:52+00:00",
+  "local": "2026-12-08T18:58:52+08:00",
+  "hn": [
+    {
+      "title": "Ten years ago I asked HN for help",
+      "score": 327,
+      "comments": 37,
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "hn": "https://news.ycombinator.com/item?id=50805617"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "score": 1074,
+      "comments": 125,
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "hn": "https://news.ycombinator.com/item?id=50798828"
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "score": 636,
+      "comments": 147,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "hn": "https://news.ycombinator.com/item?id=50800677"
+    },
+    {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "score": 261,
+      "comments": 139,
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "hn": "https://news.ycombinator.com/item?id=50803268"
+    },
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "score": 738,
+      "comments": 636,
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "hn": "https://news.ycombinator.com/item?id=50797973"
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "score": 216,
+      "comments": 37,
+      "url": "https://mrbruh.com/zoom/",
+      "hn": "https://news.ycombinator.com/item?id=50803168"
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "score": 326,
+      "comments": 237,
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "hn": "https://news.ycombinator.com/item?id=50802204"
+    },
+    {
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "score": 31,
+      "comments": 2,
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "hn": "https://news.ycombinator.com/item?id=50805459"
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "score": 288,
+      "comments": 92,
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "hn": "https://news.ycombinator.com/item?id=50800830"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "score": 377,
+      "comments": 338,
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "hn": "https://news.ycombinator.com/item?id=50796504"
+    }
+  ],
+  "github": [
+    {
+      "name": "wrong-nebula/sculta",
+      "stars": 13349,
+      "lang": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling eng",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "name": "larpcity/larp",
+      "stars": 10448,
+      "lang": "HLSL",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer sourc",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "stars": 5422,
+      "lang": "C++",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated a",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 3139,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "stars": 2088,
+      "lang": "C++",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "stars": 1848,
+      "lang": "Python",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a sing",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "stars": 1717,
+      "lang": "JavaScript",
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "name": "google-deepmind/formal-papers",
+      "stars": 1354,
+      "lang": "Lean",
+      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lea",
+      "url": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "stars": 1214,
+      "lang": "-",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "name": "atomsprout/vphone-windows",
+      "stars": 1156,
+      "lang": "PowerShell",
+      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-",
+      "url": "https://github.com/atomsprout/vphone-windows"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-07",
+    "rates": {
+      "CNY": 6.6657,
+      "EUR": 0.92039,
+      "GBP": 0.77009,
+      "JPY": 160.43
+    }
+  },
+  "crypto": {
+    "btc": 47457,
+    "btc_24h": -0.29962072297611864,
+    "eth": 1447.08,
+    "eth_24h": -2.4523428885729803
+  }
+}

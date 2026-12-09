@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-09T11:34:10+00:00",
+  "local": "2026-12-09T19:34:10+08:00",
+  "hn": [
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "score": 389,
+      "comments": 117,
+      "url": "https://github.com/google/anneal",
+      "hn": "https://news.ycombinator.com/item?id=50818064"
+    },
+    {
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "score": 162,
+      "comments": 75,
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "hn": "https://news.ycombinator.com/item?id=50818663"
+    },
+    {
+      "title": "Nano Banana 3",
+      "score": 1103,
+      "comments": 515,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "hn": "https://news.ycombinator.com/item?id=50810966"
+    },
+    {
+      "title": "The 10 Levels of Shader Math",
+      "score": 93,
+      "comments": 14,
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "hn": "https://news.ycombinator.com/item?id=50780575"
+    },
+    {
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "score": 73,
+      "comments": 13,
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "hn": "https://news.ycombinator.com/item?id=50819142"
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "score": 904,
+      "comments": 589,
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "hn": "https://news.ycombinator.com/item?id=50809071"
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "score": 366,
+      "comments": 146,
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "hn": "https://news.ycombinator.com/item?id=50813672"
+    },
+    {
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "score": 152,
+      "comments": 29,
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "hn": "https://news.ycombinator.com/item?id=50771154"
+    },
+    {
+      "title": "Confessions of a Good Samaritan Coder",
+      "score": 9,
+      "comments": 5,
+      "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
+      "hn": "https://news.ycombinator.com/item?id=50784426"
+    },
+    {
+      "title": "Building a networking switch ASIC chip",
+      "score": 78,
+      "comments": 7,
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "hn": "https://news.ycombinator.com/item?id=50818230"
+    }
+  ],
+  "github": [
+    {
+      "name": "larpcity/larp",
+      "stars": 13117,
+      "lang": "HLSL",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer sourc",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 3915,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "stars": 2525,
+      "lang": "C++",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 2330,
+      "lang": "Python",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "stars": 2137,
+      "lang": "JavaScript",
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "name": "sai2fast/zword",
+      "stars": 1626,
+      "lang": "Rust",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; e",
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "name": "atomsprout/vphone-windows",
+      "stars": 1434,
+      "lang": "PowerShell",
+      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-",
+      "url": "https://github.com/atomsprout/vphone-windows"
+    },
+    {
+      "name": "google-deepmind/formal-papers",
+      "stars": 1430,
+      "lang": "Lean",
+      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lea",
+      "url": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+      "name": "datawhalechina/how-agentic",
+      "stars": 1297,
+      "lang": "Python",
+      "desc": "📚 《从零开始设计智能体》",
+      "url": "https://github.com/datawhalechina/how-agentic"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "stars": 1260,
+      "lang": "Python",
+      "desc": "",
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-08",
+    "rates": {
+      "CNY": 6.6735,
+      "EUR": 0.922,
+      "GBP": 0.76978,
+      "JPY": 160.66
+    }
+  },
+  "crypto": {
+    "btc": 48715,
+    "btc_24h": 1.9187957918713088,
+    "eth": 1448.36,
+    "eth_24h": -0.882294722742581
+  }
+}

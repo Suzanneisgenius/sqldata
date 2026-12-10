@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-10T14:32:36+00:00",
+  "local": "2026-12-10T22:32:36+08:00",
+  "hn": [
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "score": 1064,
+      "comments": 207,
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "hn": "https://news.ycombinator.com/item?id=50837118"
+    },
+    {
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "score": 376,
+      "comments": 178,
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "hn": "https://news.ycombinator.com/item?id=50836606"
+    },
+    {
+      "title": "Qwen-SVG",
+      "score": 147,
+      "comments": 34,
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "hn": "https://news.ycombinator.com/item?id=50837516"
+    },
+    {
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "score": 68,
+      "comments": 16,
+      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+      "hn": "https://news.ycombinator.com/item?id=50798046"
+    },
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "score": 563,
+      "comments": 329,
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "hn": "https://news.ycombinator.com/item?id=50836021"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "score": 11,
+      "comments": 0,
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "hn": "https://news.ycombinator.com/item?id=50838361"
+    },
+    {
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "score": 130,
+      "comments": 75,
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "hn": "https://news.ycombinator.com/item?id=50835942"
+    },
+    {
+      "title": "Programming Vehicles in Games",
+      "score": 48,
+      "comments": 6,
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "hn": "https://news.ycombinator.com/item?id=50837498"
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "score": 386,
+      "comments": 135,
+      "url": "https://github.com/tiann/iDroid",
+      "hn": "https://news.ycombinator.com/item?id=50833569"
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "score": 1199,
+      "comments": 487,
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "hn": "https://news.ycombinator.com/item?id=50826306"
+    }
+  ],
+  "github": [
+    {
+      "name": "larpcity/larp",
+      "stars": 15242,
+      "lang": "HLSL",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer sourc",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 5626,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 4131,
+      "lang": "Python",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "tiann/iDroid",
+      "stars": 3812,
+      "lang": "C++",
+      "desc": "Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "stars": 2806,
+      "lang": "C++",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "stars": 2708,
+      "lang": "Python",
+      "desc": "",
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "stars": 2360,
+      "lang": "JavaScript",
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "stars": 2179,
+      "lang": "Python",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions fo",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "sai2fast/zword",
+      "stars": 2022,
+      "lang": "Rust",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; e",
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "name": "QwinkleTee/fastsh",
+      "stars": 1801,
+      "lang": "Rust",
+      "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standal",
+      "url": "https://github.com/QwinkleTee/fastsh"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-09",
+    "rates": {
+      "CNY": 6.6744,
+      "EUR": 0.91912,
+      "GBP": 0.76645,
+      "JPY": 161.19
+    }
+  },
+  "crypto": {
+    "btc": 48478,
+    "btc_24h": -2.3604374470060354,
+    "eth": 1476.64,
+    "eth_24h": -0.41933115148673433
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-10T02:58:57+00:00",
+  "local": "2026-12-10T10:58:57+08:00",
+  "hn": [
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "score": 801,
+      "comments": 297,
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "hn": "https://news.ycombinator.com/item?id=50826306"
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "score": 53,
+      "comments": 8,
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "hn": "https://news.ycombinator.com/item?id=50831882"
+    },
+    {
+      "title": "Always the one reaching out? Good. Stay that way.",
+      "score": 14,
+      "comments": 0,
+      "url": "https://soonly.com/always-the-one-reaching-out/",
+      "hn": "https://news.ycombinator.com/item?id=50832504"
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "score": 81,
+      "comments": 39,
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "hn": "https://news.ycombinator.com/item?id=50831338"
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "score": 249,
+      "comments": 142,
+      "url": "https://olo-desktop.com/",
+      "hn": "https://news.ycombinator.com/item?id=50829167"
+    },
+    {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "score": 414,
+      "comments": 222,
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "hn": "https://news.ycombinator.com/item?id=50828982"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "score": 496,
+      "comments": 167,
+      "url": "https://weightspacelabs.ai/theta/",
+      "hn": "https://news.ycombinator.com/item?id=50823377"
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "score": 110,
+      "comments": 45,
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "hn": "https://news.ycombinator.com/item?id=50828804"
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "score": 5,
+      "comments": 0,
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "hn": "https://news.ycombinator.com/item?id=50832741"
+    },
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "score": 66,
+      "comments": 40,
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "hn": "https://news.ycombinator.com/item?id=50829443"
+    }
+  ],
+  "github": [
+    {
+      "name": "larpcity/larp",
+      "stars": 14310,
+      "lang": "HLSL",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer sourc",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 4891,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 3774,
+      "lang": "Python",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "stars": 2672,
+      "lang": "C++",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "stars": 2404,
+      "lang": "Python",
+      "desc": "",
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "stars": 2280,
+      "lang": "JavaScript",
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "name": "sai2fast/zword",
+      "stars": 1874,
+      "lang": "Rust",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; e",
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "name": "tiann/iDroid",
+      "stars": 1774,
+      "lang": "C++",
+      "desc": "",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "QwinkleTee/fastsh",
+      "stars": 1661,
+      "lang": "Rust",
+      "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standal",
+      "url": "https://github.com/QwinkleTee/fastsh"
+    },
+    {
+      "name": "atomsprout/vphone-windows",
+      "stars": 1581,
+      "lang": "Swift",
+      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-",
+      "url": "https://github.com/atomsprout/vphone-windows"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-09",
+    "rates": {
+      "CNY": 6.6744,
+      "EUR": 0.91912,
+      "GBP": 0.76645,
+      "JPY": 161.19
+    }
+  },
+  "crypto": {
+    "btc": 48902,
+    "btc_24h": 3.8624236433117805,
+    "eth": 1483.02,
+    "eth_24h": 4.805219719437393
+  }
+}

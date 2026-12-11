@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-11T05:51:38+00:00",
+  "local": "2026-12-11T13:51:38+08:00",
+  "hn": [
+    {
+      "title": "Is your son an open source AI hacker?",
+      "score": 33,
+      "comments": 8,
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "hn": "https://news.ycombinator.com/item?id=50848787"
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "score": 534,
+      "comments": 297,
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "hn": "https://news.ycombinator.com/item?id=50843712"
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "score": 108,
+      "comments": 81,
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "hn": "https://news.ycombinator.com/item?id=50847451"
+    },
+    {
+      "title": "Bring back netbooks please",
+      "score": 298,
+      "comments": 323,
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "hn": "https://news.ycombinator.com/item?id=50844197"
+    },
+    {
+      "title": "Evangelion UI",
+      "score": 494,
+      "comments": 107,
+      "url": "https://www.ff.bio/ui/evangelion",
+      "hn": "https://news.ycombinator.com/item?id=50842081"
+    },
+    {
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "score": 332,
+      "comments": 139,
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "hn": "https://news.ycombinator.com/item?id=50847856"
+    },
+    {
+      "title": "Attention really is all you need",
+      "score": 461,
+      "comments": 169,
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "hn": "https://news.ycombinator.com/item?id=50843521"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "score": 470,
+      "comments": 255,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "hn": "https://news.ycombinator.com/item?id=50841026"
+    },
+    {
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "score": 119,
+      "comments": 51,
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "hn": "https://news.ycombinator.com/item?id=50846306"
+    },
+    {
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "score": 179,
+      "comments": 94,
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "hn": "https://news.ycombinator.com/item?id=50823234"
+    }
+  ],
+  "github": [
+    {
+      "name": "larpcity/larp",
+      "stars": 15717,
+      "lang": "HLSL",
+      "desc": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 5925,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "tiann/iDroid",
+      "stars": 5558,
+      "lang": "C++",
+      "desc": "Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 4238,
+      "lang": "Python",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "stars": 3080,
+      "lang": "Python",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions fo",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "stars": 2969,
+      "lang": "Python",
+      "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Traini",
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "stars": 2909,
+      "lang": "C++",
+      "desc": "",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "sai2fast/zword",
+      "stars": 2267,
+      "lang": "Rust",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; e",
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 2142,
+      "lang": "Python",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 1987,
+      "lang": "TypeScript",
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARK",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-10",
+    "rates": {
+      "CNY": 6.6722,
+      "EUR": 0.92123,
+      "GBP": 0.76848,
+      "JPY": 161.2
+    }
+  },
+  "crypto": {
+    "btc": 46619,
+    "btc_24h": -4.209126284618947,
+    "eth": 1445.29,
+    "eth_24h": -2.1684996830728354
+  }
+}

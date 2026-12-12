@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-12T14:53:04+00:00",
+  "local": "2026-12-12T22:53:04+08:00",
+  "hn": [
+    {
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "score": 137,
+      "comments": 81,
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "hn": "https://news.ycombinator.com/item?id=50864336"
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "score": 373,
+      "comments": 113,
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "hn": "https://news.ycombinator.com/item?id=50863065"
+    },
+    {
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "score": 36,
+      "comments": 4,
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "hn": "https://news.ycombinator.com/item?id=50853798"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "score": 1576,
+      "comments": 871,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "hn": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+      "title": "What the Old Internet Was and Why It Was Better",
+      "score": 42,
+      "comments": 32,
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "hn": "https://news.ycombinator.com/item?id=50864711"
+    },
+    {
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "score": 60,
+      "comments": 31,
+      "url": "https://github.com/plainprince/pwb",
+      "hn": "https://news.ycombinator.com/item?id=50864434"
+    },
+    {
+      "title": "Notes on the TRACE Act",
+      "score": 198,
+      "comments": 69,
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "hn": "https://news.ycombinator.com/item?id=50862859"
+    },
+    {
+      "title": "Which UK city leaves you with the most money after rent?",
+      "score": 20,
+      "comments": 21,
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "hn": "https://news.ycombinator.com/item?id=50865159"
+    },
+    {
+      "title": "Theorems That Scale",
+      "score": 24,
+      "comments": 1,
+      "url": "https://theorem.dev/blog/theorems-that-scale/",
+      "hn": "https://news.ycombinator.com/item?id=50829712"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "score": 402,
+      "comments": 90,
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "hn": "https://news.ycombinator.com/item?id=50861500"
+    }
+  ],
+  "github": [
+    {
+      "name": "tiann/iDroid",
+      "stars": 9500,
+      "lang": "C++",
+      "desc": "Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 6411,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 5523,
+      "lang": "Python",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "skuza-oss/vodka",
+      "stars": 4800,
+      "lang": "HLSL",
+      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launche",
+      "url": "https://github.com/skuza-oss/vodka"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 4400,
+      "lang": "Python",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "stars": 3611,
+      "lang": "Python",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions fo",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 2829,
+      "lang": "TypeScript",
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARK",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "stars": 2822,
+      "lang": "-",
+      "desc": "",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "name": "anshpay/simbox",
+      "stars": 2640,
+      "lang": "Python",
+      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 ",
+      "url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "name": "sai2fast/zword",
+      "stars": 2621,
+      "lang": "Rust",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; e",
+      "url": "https://github.com/sai2fast/zword"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-11",
+    "rates": {
+      "CNY": 6.6806,
+      "EUR": 0.92421,
+      "GBP": 0.77177,
+      "JPY": 161.2
+    }
+  },
+  "crypto": {
+    "btc": 48067,
+    "btc_24h": 4.675192826168752,
+    "eth": 1473.5,
+    "eth_24h": 3.6440884306058283
+  }
+}

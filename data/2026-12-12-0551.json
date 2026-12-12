@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-12T05:51:48+00:00",
+  "local": "2026-12-12T13:51:48+08:00",
+  "hn": [
+    {
+      "title": "GPT-6.3 Astra",
+      "score": 1295,
+      "comments": 724,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "hn": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "score": 214,
+      "comments": 46,
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "hn": "https://news.ycombinator.com/item?id=50860580"
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "score": 305,
+      "comments": 137,
+      "url": "https://portablemarkdown.com",
+      "hn": "https://news.ycombinator.com/item?id=50859578"
+    },
+    {
+      "title": "Show HN: I built a retro game console for my kids",
+      "score": 182,
+      "comments": 44,
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "hn": "https://news.ycombinator.com/item?id=50838363"
+    },
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "score": 228,
+      "comments": 34,
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "hn": "https://news.ycombinator.com/item?id=50859662"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "score": 105,
+      "comments": 26,
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "hn": "https://news.ycombinator.com/item?id=50861500"
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "score": 338,
+      "comments": 65,
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "hn": "https://news.ycombinator.com/item?id=50857365"
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "score": 65,
+      "comments": 9,
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "hn": "https://news.ycombinator.com/item?id=50860741"
+    },
+    {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "score": 37,
+      "comments": 14,
+      "url": "https://eraofai.org/",
+      "hn": "https://news.ycombinator.com/item?id=50861666"
+    },
+    {
+      "title": "A kind thing more people should do",
+      "score": 155,
+      "comments": 44,
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "hn": "https://news.ycombinator.com/item?id=50859459"
+    }
+  ],
+  "github": [
+    {
+      "name": "tiann/iDroid",
+      "stars": 8559,
+      "lang": "C++",
+      "desc": "Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "stars": 6273,
+      "lang": "JavaScript",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 5226,
+      "lang": "Python",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 4367,
+      "lang": "Python",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "skuza-oss/vodka",
+      "stars": 3888,
+      "lang": "HLSL",
+      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launche",
+      "url": "https://github.com/skuza-oss/vodka"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "stars": 3517,
+      "lang": "Python",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions fo",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 2704,
+      "lang": "TypeScript",
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARK",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "stars": 2679,
+      "lang": "-",
+      "desc": "",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "name": "sai2fast/zword",
+      "stars": 2546,
+      "lang": "Rust",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; e",
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "name": "anshpay/simbox",
+      "stars": 2156,
+      "lang": "Python",
+      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 ",
+      "url": "https://github.com/anshpay/simbox"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-11",
+    "rates": {
+      "CNY": 6.6806,
+      "EUR": 0.92421,
+      "GBP": 0.77177,
+      "JPY": 161.2
+    }
+  },
+  "crypto": {
+    "btc": 47499,
+    "btc_24h": 1.775587871523245,
+    "eth": 1457.89,
+    "eth_24h": 0.7982192364865544
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-14T14:19:16+00:00",
+  "local": "2026-12-14T22:19:16+08:00",
+  "hn": [
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "score": 488,
+      "comments": 226,
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "hn": "https://news.ycombinator.com/item?id=50889013"
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "score": 653,
+      "comments": 94,
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "hn": "https://news.ycombinator.com/item?id=50888574"
+    },
+    {
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "score": 166,
+      "comments": 87,
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "hn": "https://news.ycombinator.com/item?id=50888073"
+    },
+    {
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "score": 44,
+      "comments": 16,
+      "url": "https://status.hashicorp.com",
+      "hn": "https://news.ycombinator.com/item?id=50889233"
+    },
+    {
+      "title": "Advent of NT4",
+      "score": 61,
+      "comments": 13,
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "hn": "https://news.ycombinator.com/item?id=50888384"
+    },
+    {
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "score": 20,
+      "comments": 19,
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "hn": "https://news.ycombinator.com/item?id=50888828"
+    },
+    {
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "score": 544,
+      "comments": 143,
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "hn": "https://news.ycombinator.com/item?id=50882876"
+    },
+    {
+      "title": "Strudel Flow: a flow-based musical sequencer",
+      "score": 25,
+      "comments": 6,
+      "url": "https://xyflow.com/strudel-flow",
+      "hn": "https://news.ycombinator.com/item?id=50806872"
+    },
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "score": 626,
+      "comments": 302,
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "hn": "https://news.ycombinator.com/item?id=50880229"
+    },
+    {
+      "title": "Falsehoods programmers believe about fonts (2018)",
+      "score": 10,
+      "comments": 7,
+      "url": "https://github.com/RoelN/Font-Falsehoods",
+      "hn": "https://news.ycombinator.com/item?id=50889875"
+    }
+  ],
+  "github": [
+    {
+      "name": "tiann/iDroid",
+      "stars": 12570,
+      "lang": "C++",
+      "desc": "Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 6552,
+      "lang": "Python",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 4549,
+      "lang": "Python",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "stars": 3869,
+      "lang": "Python",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions fo",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "anshpay/simbox",
+      "stars": 3283,
+      "lang": "Python",
+      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 ",
+      "url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 3229,
+      "lang": "TypeScript",
+      "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "stars": 3201,
+      "lang": "-",
+      "desc": "",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 2803,
+      "lang": "Python",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,0",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2276,
+      "lang": "Python",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "anomalyco/tear",
+      "stars": 1772,
+      "lang": "TypeScript",
+      "desc": "Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-11",
+    "rates": {
+      "CNY": 6.6806,
+      "EUR": 0.92421,
+      "GBP": 0.77177,
+      "JPY": 161.2
+    }
+  },
+  "crypto": {
+    "btc": 46842,
+    "btc_24h": -2.0806202202438078,
+    "eth": 1455.43,
+    "eth_24h": -1.7500197418666283
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-15T19:36:19+00:00",
+  "local": "2026-12-16T03:36:19+08:00",
+  "hn": [
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "score": 1013,
+      "comments": 475,
+      "url": "https://github.com/lostfnm/hotd0g",
+      "hn": "https://news.ycombinator.com/item?id=50906571"
+    },
+    {
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "score": 74,
+      "comments": 20,
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "hn": "https://news.ycombinator.com/item?id=50907779"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "score": 89,
+      "comments": 29,
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "hn": "https://news.ycombinator.com/item?id=50906767"
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "score": 331,
+      "comments": 266,
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "hn": "https://news.ycombinator.com/item?id=50906074"
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "score": 25,
+      "comments": 4,
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "hn": "https://news.ycombinator.com/item?id=50909348"
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "score": 155,
+      "comments": 30,
+      "url": "https://go.dev/blog/llm-era",
+      "hn": "https://news.ycombinator.com/item?id=50905666"
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "score": 109,
+      "comments": 19,
+      "url": "https://github.com/tenderlove/zruby",
+      "hn": "https://news.ycombinator.com/item?id=50906148"
+    },
+    {
+      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+      "score": 97,
+      "comments": 75,
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "hn": "https://news.ycombinator.com/item?id=50872035"
+    },
+    {
+      "title": "Sprites 2",
+      "score": 58,
+      "comments": 26,
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "hn": "https://news.ycombinator.com/item?id=50906969"
+    },
+    {
+      "title": "Principles of Loop Engineering",
+      "score": 438,
+      "comments": 290,
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "hn": "https://news.ycombinator.com/item?id=50903585"
+    }
+  ],
+  "github": [
+    {
+      "name": "tiann/iDroid",
+      "stars": 13861,
+      "lang": "C++",
+      "desc": "Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 6964,
+      "lang": "Python",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 5121,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "stars": 3975,
+      "lang": "Python",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions fo",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 3426,
+      "lang": "TypeScript",
+      "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 2934,
+      "lang": "Python",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,0",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2654,
+      "lang": "Python",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 2033,
+      "lang": "-",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and ",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "stars": 1933,
+      "lang": "C++",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the ",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "anomalyco/tear",
+      "stars": 1885,
+      "lang": "TypeScript",
+      "desc": "Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-15",
+    "rates": {
+      "CNY": 6.6986,
+      "EUR": 0.93171,
+      "GBP": 0.7797,
+      "JPY": 162.04
+    }
+  },
+  "crypto": {
+    "btc": 45569,
+    "btc_24h": -2.443255489295511,
+    "eth": 1410.98,
+    "eth_24h": -2.4105536100390603
+  }
+}

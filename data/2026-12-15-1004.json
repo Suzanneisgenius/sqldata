@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-15T10:04:00+00:00",
+  "local": "2026-12-15T18:04:00+08:00",
+  "hn": [
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "score": 610,
+      "comments": 276,
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "hn": "https://news.ycombinator.com/item?id=50899404"
+    },
+    {
+      "title": "Beal's Conjecture Solved [pdf]",
+      "score": 52,
+      "comments": 33,
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "hn": "https://news.ycombinator.com/item?id=50902382"
+    },
+    {
+      "title": "Skydive",
+      "score": 1421,
+      "comments": 1204,
+      "url": "https://openai.com/index/meet-skydive/",
+      "hn": "https://news.ycombinator.com/item?id=50895017"
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "score": 2159,
+      "comments": 906,
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "hn": "https://news.ycombinator.com/item?id=50889013"
+    },
+    {
+      "title": "How to get P-384 certificates from Let's Encrypt",
+      "score": 149,
+      "comments": 56,
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "hn": "https://news.ycombinator.com/item?id=50854178"
+    },
+    {
+      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "score": 60,
+      "comments": 43,
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "hn": "https://news.ycombinator.com/item?id=50872804"
+    },
+    {
+      "title": "Technical Review at Oxide",
+      "score": 368,
+      "comments": 109,
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "hn": "https://news.ycombinator.com/item?id=50895419"
+    },
+    {
+      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+      "score": 35,
+      "comments": 9,
+      "url": "https://google.github.io/mecari/",
+      "hn": "https://news.ycombinator.com/item?id=50865952"
+    },
+    {
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "score": 329,
+      "comments": 97,
+      "url": "https://github.com/ds-kimi/keytremor",
+      "hn": "https://news.ycombinator.com/item?id=50896804"
+    },
+    {
+      "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+      "score": 20,
+      "comments": 34,
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "hn": "https://news.ycombinator.com/item?id=50901760"
+    }
+  ],
+  "github": [
+    {
+      "name": "tiann/iDroid",
+      "stars": 13489,
+      "lang": "C++",
+      "desc": "Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 6815,
+      "lang": "Python",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "stars": 3934,
+      "lang": "Python",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions fo",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 3383,
+      "lang": "TypeScript",
+      "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 2894,
+      "lang": "Python",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,0",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2540,
+      "lang": "Python",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 1952,
+      "lang": "-",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and ",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "anomalyco/tear",
+      "stars": 1852,
+      "lang": "TypeScript",
+      "desc": "Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "stars": 1830,
+      "lang": "C++",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the ",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "facebookresearch/universal-brain",
+      "stars": 1651,
+      "lang": "Jupyter Notebook",
+      "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "url": "https://github.com/facebookresearch/universal-brain"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-14",
+    "rates": {
+      "CNY": 6.692,
+      "EUR": 0.92989,
+      "GBP": 0.77681,
+      "JPY": 161.87
+    }
+  },
+  "crypto": {
+    "btc": 44879,
+    "btc_24h": -4.271625662705196,
+    "eth": 1372.93,
+    "eth_24h": -6.124045305017183
+  }
+}

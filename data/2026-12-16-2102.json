@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-16T21:02:47+00:00",
+  "local": "2026-12-17T05:02:47+08:00",
+  "hn": [
+    {
+      "title": "The End of Anna's Archive",
+      "score": 1072,
+      "comments": 252,
+      "url": "https://annas-archive.gl/",
+      "hn": "https://news.ycombinator.com/item?id=50924202"
+    },
+    {
+      "title": "Own Your Phone Initiative",
+      "score": 116,
+      "comments": 25,
+      "url": "https://www.ownyourphone.org/",
+      "hn": "https://news.ycombinator.com/item?id=50925154"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "score": 69,
+      "comments": 13,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "hn": "https://news.ycombinator.com/item?id=50925298"
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "score": 125,
+      "comments": 29,
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "hn": "https://news.ycombinator.com/item?id=50924548"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "score": 104,
+      "comments": 25,
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "hn": "https://news.ycombinator.com/item?id=50923985"
+    },
+    {
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "score": 65,
+      "comments": 16,
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "hn": "https://news.ycombinator.com/item?id=50924467"
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "score": 222,
+      "comments": 95,
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "hn": "https://news.ycombinator.com/item?id=50921804"
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "score": 344,
+      "comments": 140,
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "hn": "https://news.ycombinator.com/item?id=50920167"
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "score": 319,
+      "comments": 93,
+      "url": "https://github.com/saadkamal/opensky",
+      "hn": "https://news.ycombinator.com/item?id=50920909"
+    },
+    {
+      "title": "Xorg-Server 26.1.0",
+      "score": 31,
+      "comments": 2,
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "hn": "https://news.ycombinator.com/item?id=50925118"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 17541,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 7149,
+      "lang": "Python",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 3039,
+      "lang": "Python",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,0",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2909,
+      "lang": "Python",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 2588,
+      "lang": "JavaScript",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 2242,
+      "lang": "-",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and ",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "stars": 2092,
+      "lang": "C++",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the ",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "anomalyco/tear",
+      "stars": 1957,
+      "lang": "TypeScript",
+      "desc": "Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "name": "lostfnm/hotd0g",
+      "stars": 1897,
+      "lang": "Objective-C",
+      "desc": "",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "name": "future-agi/omega",
+      "stars": 1439,
+      "lang": "TypeScript",
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agent",
+      "url": "https://github.com/future-agi/omega"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-16",
+    "rates": {
+      "CNY": 6.7118,
+      "EUR": 0.93423,
+      "GBP": 0.78368,
+      "JPY": 162.01
+    }
+  },
+  "crypto": {
+    "btc": 43733,
+    "btc_24h": -3.563128461912737,
+    "eth": 1350.57,
+    "eth_24h": -3.7578002463854503
+  }
+}

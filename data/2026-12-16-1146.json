@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-16T11:46:10+00:00",
+  "local": "2026-12-16T19:46:10+08:00",
+  "hn": [
+    {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "score": 95,
+      "comments": 45,
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "hn": "https://news.ycombinator.com/item?id=50917761"
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "score": 58,
+      "comments": 10,
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "hn": "https://news.ycombinator.com/item?id=50917360"
+    },
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "score": 746,
+      "comments": 200,
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "hn": "https://news.ycombinator.com/item?id=50912948"
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "score": 2256,
+      "comments": 1117,
+      "url": "https://github.com/lostfnm/hotd0g",
+      "hn": "https://news.ycombinator.com/item?id=50906571"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "score": 253,
+      "comments": 175,
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "hn": "https://news.ycombinator.com/item?id=50914441"
+    },
+    {
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "score": 15,
+      "comments": 1,
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "hn": "https://news.ycombinator.com/item?id=50917420"
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "score": 915,
+      "comments": 318,
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "hn": "https://news.ycombinator.com/item?id=50909348"
+    },
+    {
+      "title": "Myths of Maths: The Golden Ratio",
+      "score": 49,
+      "comments": 12,
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "hn": "https://news.ycombinator.com/item?id=50873515"
+    },
+    {
+      "title": "Gemini Decision 2",
+      "score": 452,
+      "comments": 135,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "hn": "https://news.ycombinator.com/item?id=50911482"
+    },
+    {
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "score": 84,
+      "comments": 39,
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "hn": "https://news.ycombinator.com/item?id=50916849"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 13021,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 7075,
+      "lang": "Python",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 3018,
+      "lang": "Python",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,0",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2835,
+      "lang": "Python",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 2163,
+      "lang": "-",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and ",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "stars": 2044,
+      "lang": "C++",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the ",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "anomalyco/tear",
+      "stars": 1929,
+      "lang": "TypeScript",
+      "desc": "Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 1598,
+      "lang": "JavaScript",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "lostfnm/hotd0g",
+      "stars": 1542,
+      "lang": "Objective-C",
+      "desc": "",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "name": "51bodila/awesome-chatgpt-trading",
+      "stars": 1141,
+      "lang": "Python",
+      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI tradi",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-15",
+    "rates": {
+      "CNY": 6.6986,
+      "EUR": 0.93171,
+      "GBP": 0.7797,
+      "JPY": 162.04
+    }
+  },
+  "crypto": {
+    "btc": 43894,
+    "btc_24h": -3.245877077722021,
+    "eth": 1374.56,
+    "eth_24h": -0.876197743159873
+  }
+}

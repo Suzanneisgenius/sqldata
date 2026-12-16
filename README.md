@@ -2,8 +2,8 @@
 
 Twice-daily snapshot of Hacker News, new GitHub repos, FX rates and crypto, refreshed automatically by GitHub Actions (08:17 / 20:17 Asia/Shanghai).
 
-**Last updated:** 2026-12-16 03:36 (UTC+8) · `2026-12-15 19:36Z`  
-**Stats:** 80 snapshots · 41 days tracked · current streak 41 day(s) · since 2026-11-05
+**Last updated:** 2026-12-16 13:55 (UTC+8) · `2026-12-16 05:55Z`  
+**Stats:** 81 snapshots · 42 days tracked · current streak 42 day(s) · since 2026-11-05
 
 📈 **Daily trending digest:** [TRENDING.md](TRENDING.md) · archive in `trending/` · a GitHub Issue is opened every morning
 
@@ -11,8 +11,8 @@ Twice-daily snapshot of Hacker News, new GitHub repos, FX rates and crypto, refr
 
 | Pair | Value | | Asset | USD | 24h |
 |---|---:|---|---|---:|---:|
-| USD/CNY | 6.6986 | | BTC | 45,569 | -2.4% |
-| USD/EUR | 0.9317 | | ETH | 1,411 | -2.4% |
+| USD/CNY | 6.6986 | | BTC | 44,761 | +0.8% |
+| USD/EUR | 0.9317 | | ETH | 1,405 | +2.2% |
 | USD/JPY | 162.04 | | | | |
 | USD/GBP | 0.7797 | | | | |
 
@@ -22,31 +22,31 @@ FX reference date (ECB): 2026-12-15 · history in `data/fx-history.csv`
 
 | # | Story | Points | Comments |
 |---:|---|---:|---:|
-| 1 | [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | 1013 | [475](https://news.ycombinator.com/item?id=50906571) |
-| 2 | [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc) | 74 | [20](https://news.ycombinator.com/item?id=50907779) |
-| 3 | [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) | 89 | [29](https://news.ycombinator.com/item?id=50906767) |
-| 4 | [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) | 331 | [266](https://news.ycombinator.com/item?id=50906074) |
-| 5 | [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) | 25 | [4](https://news.ycombinator.com/item?id=50909348) |
-| 6 | [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) | 155 | [30](https://news.ycombinator.com/item?id=50905666) |
-| 7 | [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby) | 109 | [19](https://news.ycombinator.com/item?id=50906148) |
-| 8 | [Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html) | 97 | [75](https://news.ycombinator.com/item?id=50872035) |
-| 9 | [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview) | 58 | [26](https://news.ycombinator.com/item?id=50906969) |
-| 10 | [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) | 438 | [290](https://news.ycombinator.com/item?id=50903585) |
+| 1 | [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) | 437 | [91](https://news.ycombinator.com/item?id=50912948) |
+| 2 | [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | 1987 | [1028](https://news.ycombinator.com/item?id=50906571) |
+| 3 | [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) | 731 | [277](https://news.ycombinator.com/item?id=50909348) |
+| 4 | [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) | 357 | [102](https://news.ycombinator.com/item?id=50910525) |
+| 5 | [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) | 85 | [30](https://news.ycombinator.com/item?id=50913660) |
+| 6 | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | 319 | [94](https://news.ycombinator.com/item?id=50911482) |
+| 7 | [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | 91 | [58](https://news.ycombinator.com/item?id=50914441) |
+| 8 | [The 'magical' Shell history: Atuin](https://swissmakers.ch/en/shell-history-atuin/) | 21 | [2](https://news.ycombinator.com/item?id=50900295) |
+| 9 | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) | 603 | [235](https://news.ycombinator.com/item?id=50913048) |
+| 10 | [Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/) | 9 | [1](https://news.ycombinator.com/item?id=50914988) |
 
 ## GitHub · Hottest repos created in the last 7 days
 
 | # | Repo | Stars | Lang | Description |
 |---:|---|---:|---|---|
-| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | 13,861 | C++ | Open an app. You're in iOS. |
-| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 6,964 | Python | Your own uncensored AI on your computer or phone. One command checks your device, picks th |
-| 3 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 5,121 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo |
-| 4 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 3,975 | Python | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions fo |
-| 5 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | 3,426 | TypeScript | LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 |
-| 6 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 2,934 | Python | Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,0 |
-| 7 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 2,654 | Python | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl |
-| 8 | [anomalyco/blood](https://github.com/anomalyco/blood) | 2,033 | - | A safe systems programming language with zero unsafe, typed effects, value semantics, and  |
-| 9 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 1,933 | C++ | Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the  |
-| 10 | [anomalyco/tear](https://github.com/anomalyco/tear) | 1,885 | TypeScript | Deterministic simulation and model-based testing. Verify your code. |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 9,703 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 7,033 | Python | Your own uncensored AI on your computer or phone. One command checks your device, picks th |
+| 3 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 3,001 | Python | Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,0 |
+| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 2,757 | Python | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl |
+| 5 | [anomalyco/blood](https://github.com/anomalyco/blood) | 2,125 | - | A safe systems programming language with zero unsafe, typed effects, value semantics, and  |
+| 6 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 2,001 | C++ | Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the  |
+| 7 | [anomalyco/tear](https://github.com/anomalyco/tear) | 1,913 | TypeScript | Deterministic simulation and model-based testing. Verify your code. |
+| 8 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | 1,381 | Objective-C |  |
+| 9 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 1,179 | JavaScript | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y |
+| 10 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | 1,132 | Python | Two paths in one repo: learn quant trading from zero, or trade now with a team of AI tradi |
 
 ---
 Raw snapshots live in `data/` (one JSON per run). Script: `scripts/update.py`.

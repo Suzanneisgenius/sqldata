@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-16T05:55:55+00:00",
+  "local": "2026-12-16T13:55:55+08:00",
+  "hn": [
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "score": 437,
+      "comments": 91,
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "hn": "https://news.ycombinator.com/item?id=50912948"
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "score": 1987,
+      "comments": 1028,
+      "url": "https://github.com/lostfnm/hotd0g",
+      "hn": "https://news.ycombinator.com/item?id=50906571"
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "score": 731,
+      "comments": 277,
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "hn": "https://news.ycombinator.com/item?id=50909348"
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "score": 357,
+      "comments": 102,
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "hn": "https://news.ycombinator.com/item?id=50910525"
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "score": 85,
+      "comments": 30,
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "hn": "https://news.ycombinator.com/item?id=50913660"
+    },
+    {
+      "title": "Gemini Decision 2",
+      "score": 319,
+      "comments": 94,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "hn": "https://news.ycombinator.com/item?id=50911482"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "score": 91,
+      "comments": 58,
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "hn": "https://news.ycombinator.com/item?id=50914441"
+    },
+    {
+      "title": "The 'magical' Shell history: Atuin",
+      "score": 21,
+      "comments": 2,
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "hn": "https://news.ycombinator.com/item?id=50900295"
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "score": 603,
+      "comments": 235,
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "hn": "https://news.ycombinator.com/item?id=50913048"
+    },
+    {
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "score": 9,
+      "comments": 1,
+      "url": "https://sparkyniner.github.io/undertone/",
+      "hn": "https://news.ycombinator.com/item?id=50914988"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 9703,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "stars": 7033,
+      "lang": "Python",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 3001,
+      "lang": "Python",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,0",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2757,
+      "lang": "Python",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 2125,
+      "lang": "-",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and ",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "stars": 2001,
+      "lang": "C++",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the ",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "anomalyco/tear",
+      "stars": 1913,
+      "lang": "TypeScript",
+      "desc": "Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "name": "lostfnm/hotd0g",
+      "stars": 1381,
+      "lang": "Objective-C",
+      "desc": "",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 1179,
+      "lang": "JavaScript",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "51bodila/awesome-chatgpt-trading",
+      "stars": 1132,
+      "lang": "Python",
+      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI tradi",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-15",
+    "rates": {
+      "CNY": 6.6986,
+      "EUR": 0.93171,
+      "GBP": 0.7797,
+      "JPY": 162.04
+    }
+  },
+  "crypto": {
+    "btc": 44761,
+    "btc_24h": 0.75311177274173,
+    "eth": 1405.4,
+    "eth_24h": 2.217503191178899
+  }
+}

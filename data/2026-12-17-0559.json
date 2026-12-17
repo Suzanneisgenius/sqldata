@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-17T05:59:18+00:00",
+  "local": "2026-12-17T13:59:18+08:00",
+  "hn": [
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "score": 969,
+      "comments": 393,
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "hn": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "title": "The end of Anna's Archive",
+      "score": 2747,
+      "comments": 676,
+      "url": "https://annas-archive.gl/",
+      "hn": "https://news.ycombinator.com/item?id=50924202"
+    },
+    {
+      "title": "Own Your Phone",
+      "score": 924,
+      "comments": 265,
+      "url": "https://www.ownyourphone.org/",
+      "hn": "https://news.ycombinator.com/item?id=50925154"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "score": 262,
+      "comments": 91,
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "hn": "https://news.ycombinator.com/item?id=50928210"
+    },
+    {
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "score": 74,
+      "comments": 43,
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "hn": "https://news.ycombinator.com/item?id=50930674"
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "score": 259,
+      "comments": 32,
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "hn": "https://news.ycombinator.com/item?id=50926931"
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "score": 115,
+      "comments": 13,
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "hn": "https://news.ycombinator.com/item?id=50928992"
+    },
+    {
+      "title": "FreeBSD 15.2 Release",
+      "score": 13,
+      "comments": 0,
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "hn": "https://news.ycombinator.com/item?id=50900902"
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "score": 398,
+      "comments": 114,
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "hn": "https://news.ycombinator.com/item?id=50924548"
+    },
+    {
+      "title": "Pixel Art for an Incompetent Artist",
+      "score": 66,
+      "comments": 28,
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "hn": "https://news.ycombinator.com/item?id=50890124"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 20581,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 3465,
+      "lang": "JavaScript",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 3366,
+      "lang": "Python",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 2284,
+      "lang": "-",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and ",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "lostfnm/hotd0g",
+      "stars": 2135,
+      "lang": "Objective-C",
+      "desc": "",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "stars": 2127,
+      "lang": "C++",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the ",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 1444,
+      "lang": "Rust",
+      "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms cap",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "huami1314/Facet",
+      "stars": 1191,
+      "lang": "Swift",
+      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "url": "https://github.com/huami1314/Facet"
+    },
+    {
+      "name": "51bodila/awesome-chatgpt-trading",
+      "stars": 1154,
+      "lang": "Python",
+      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI tradi",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    },
+    {
+      "name": "ShintoKosei/Opusetta",
+      "stars": 1037,
+      "lang": "Kotlin",
+      "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "url": "https://github.com/ShintoKosei/Opusetta"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-16",
+    "rates": {
+      "CNY": 6.7118,
+      "EUR": 0.93423,
+      "GBP": 0.78368,
+      "JPY": 162.01
+    }
+  },
+  "crypto": {
+    "btc": 45042,
+    "btc_24h": 0.6422626915057118,
+    "eth": 1401.38,
+    "eth_24h": -0.24375973024166664
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-17T17:54:53+00:00",
+  "local": "2026-12-18T01:54:53+08:00",
+  "hn": [
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "score": 702,
+      "comments": 169,
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "hn": "https://news.ycombinator.com/item?id=50936183"
+    },
+    {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "score": 423,
+      "comments": 231,
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "hn": "https://news.ycombinator.com/item?id=50936753"
+    },
+    {
+      "title": "Mistral 5 Flash and Nano",
+      "score": 223,
+      "comments": 61,
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "hn": "https://news.ycombinator.com/item?id=50937919"
+    },
+    {
+      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "score": 176,
+      "comments": 58,
+      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+      "hn": "https://news.ycombinator.com/item?id=50937717"
+    },
+    {
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "score": 74,
+      "comments": 18,
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "hn": "https://news.ycombinator.com/item?id=50938539"
+    },
+    {
+      "title": "Claude Conjectures",
+      "score": 74,
+      "comments": 23,
+      "url": "https://www.anthropic.com/conjectures",
+      "hn": "https://news.ycombinator.com/item?id=50938868"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "score": 2344,
+      "comments": 943,
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "hn": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "score": 1,
+      "comments": 0,
+      "url": "https://tasklet.ai/careers/customer-success-engineer",
+      "hn": "https://news.ycombinator.com/item?id=50938786"
+    },
+    {
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "score": 375,
+      "comments": 143,
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "hn": "https://news.ycombinator.com/item?id=50936177"
+    },
+    {
+      "title": "WebKit Features for Safari 27.3",
+      "score": 41,
+      "comments": 19,
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "hn": "https://news.ycombinator.com/item?id=50938459"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 24564,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 4527,
+      "lang": "JavaScript",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 3718,
+      "lang": "Python",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they pl",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 2355,
+      "lang": "-",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and ",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "lostfnm/hotd0g",
+      "stars": 2287,
+      "lang": "Objective-C",
+      "desc": "",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "stars": 2185,
+      "lang": "C++",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the ",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 2059,
+      "lang": "Rust",
+      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms ca",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "stars": 1470,
+      "lang": "JavaScript",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, g",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 1418,
+      "lang": "JavaScript",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "huami1314/Facet",
+      "stars": 1254,
+      "lang": "Swift",
+      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "url": "https://github.com/huami1314/Facet"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-17",
+    "rates": {
+      "CNY": 6.7051,
+      "EUR": 0.93362,
+      "GBP": 0.78282,
+      "JPY": 161.19
+    }
+  },
+  "crypto": {
+    "btc": 46160,
+    "btc_24h": 7.817392465744975,
+    "eth": 1490.62,
+    "eth_24h": 13.33970260276648
+  }
+}

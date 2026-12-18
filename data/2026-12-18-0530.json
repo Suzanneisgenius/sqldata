@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-18T05:30:11+00:00",
+  "local": "2026-12-18T13:30:11+08:00",
+  "hn": [
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "score": 1143,
+      "comments": 314,
+      "url": "https://mistral.ai/news/mistral-5/",
+      "hn": "https://news.ycombinator.com/item?id=50940325"
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "score": 15,
+      "comments": 2,
+      "url": "https://meet.hn",
+      "hn": "https://news.ycombinator.com/item?id=50947153"
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "score": 1388,
+      "comments": 388,
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "hn": "https://news.ycombinator.com/item?id=50936183"
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "score": 173,
+      "comments": 81,
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "hn": "https://news.ycombinator.com/item?id=50931799"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "score": 320,
+      "comments": 96,
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "hn": "https://news.ycombinator.com/item?id=50942394"
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "score": 872,
+      "comments": 506,
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "hn": "https://news.ycombinator.com/item?id=50936753"
+    },
+    {
+      "title": "Internet Friends",
+      "score": 2328,
+      "comments": 461,
+      "url": "https://xkcd.com/3338/",
+      "hn": "https://news.ycombinator.com/item?id=50924121"
+    },
+    {
+      "title": "Mathocalypse Tracker",
+      "score": 105,
+      "comments": 84,
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "hn": "https://news.ycombinator.com/item?id=50945279"
+    },
+    {
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "score": 33,
+      "comments": 7,
+      "url": "https://arxiv.org/abs/2612.26424",
+      "hn": "https://news.ycombinator.com/item?id=50946331"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "score": 395,
+      "comments": 190,
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "hn": "https://news.ycombinator.com/item?id=50939439"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 26955,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 5018,
+      "lang": "JavaScript",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 2434,
+      "lang": "Rust",
+      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms ca",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 2401,
+      "lang": "-",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and ",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "stars": 1743,
+      "lang": "JavaScript",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, g",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 1722,
+      "lang": "JavaScript",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "huami1314/Facet",
+      "stars": 1285,
+      "lang": "Swift",
+      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "url": "https://github.com/huami1314/Facet"
+    },
+    {
+      "name": "nexu-io/opentv",
+      "stars": 1171,
+      "lang": "TypeScript",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templ",
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "stars": 1092,
+      "lang": "Python",
+      "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio ",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    },
+    {
+      "name": "zhenbai123/GPT-code-video-skills",
+      "stars": 1088,
+      "lang": "Python",
+      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-17",
+    "rates": {
+      "CNY": 6.7051,
+      "EUR": 0.93362,
+      "GBP": 0.78282,
+      "JPY": 161.19
+    }
+  },
+  "crypto": {
+    "btc": 44536,
+    "btc_24h": -1.1835735739735425,
+    "eth": 1423.06,
+    "eth_24h": 1.609892672679682
+  }
+}

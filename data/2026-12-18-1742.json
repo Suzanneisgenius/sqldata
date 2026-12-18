@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-18T17:42:35+00:00",
+  "local": "2026-12-19T01:42:35+08:00",
+  "hn": [
+    {
+      "title": "Long Live Anna's Archive",
+      "score": 711,
+      "comments": 201,
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "hn": "https://news.ycombinator.com/item?id=50951237"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "score": 178,
+      "comments": 59,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "hn": "https://news.ycombinator.com/item?id=50953208"
+    },
+    {
+      "title": "Gemini Helium",
+      "score": 213,
+      "comments": 166,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "hn": "https://news.ycombinator.com/item?id=50953587"
+    },
+    {
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "score": 201,
+      "comments": 44,
+      "url": "https://chalmovsky.com/posts/contabo",
+      "hn": "https://news.ycombinator.com/item?id=50951711"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "score": 194,
+      "comments": 133,
+      "url": "https://github.com/anthropics/rattle",
+      "hn": "https://news.ycombinator.com/item?id=50953345"
+    },
+    {
+      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+      "score": 12,
+      "comments": 2,
+      "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+      "hn": "https://news.ycombinator.com/item?id=50954298"
+    },
+    {
+      "title": "The Future of Libjpeg-Turbo",
+      "score": 84,
+      "comments": 45,
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "hn": "https://news.ycombinator.com/item?id=50951802"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "score": 343,
+      "comments": 141,
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "hn": "https://news.ycombinator.com/item?id=50948647"
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "score": 702,
+      "comments": 249,
+      "url": "https://meet.hn",
+      "hn": "https://news.ycombinator.com/item?id=50947153"
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "score": 526,
+      "comments": 145,
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "hn": "https://news.ycombinator.com/item?id=50947421"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 29753,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 5526,
+      "lang": "JavaScript",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 3046,
+      "lang": "Rust",
+      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms ca",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 2453,
+      "lang": "-",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and ",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "anthropics/rattle",
+      "stars": 2112,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "stars": 2025,
+      "lang": "JavaScript",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, g",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 1993,
+      "lang": "JavaScript",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "stars": 1487,
+      "lang": "C",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defin",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "nexu-io/opentv",
+      "stars": 1414,
+      "lang": "TypeScript",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templ",
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "name": "huami1314/Facet",
+      "stars": 1320,
+      "lang": "Swift",
+      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "url": "https://github.com/huami1314/Facet"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-18",
+    "rates": {
+      "CNY": 6.7038,
+      "EUR": 0.93423,
+      "GBP": 0.78146,
+      "JPY": 161.5
+    }
+  },
+  "crypto": {
+    "btc": 45674,
+    "btc_24h": -1.063028868180508,
+    "eth": 1497.38,
+    "eth_24h": 0.336544708518165
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-19T17:01:34+00:00",
+  "local": "2026-12-20T01:01:34+08:00",
+  "hn": [
+    {
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "score": 210,
+      "comments": 53,
+      "url": "https://github.com/the-shop/mitnc",
+      "hn": "https://news.ycombinator.com/item?id=50966598"
+    },
+    {
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "score": 158,
+      "comments": 74,
+      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "hn": "https://news.ycombinator.com/item?id=50928555"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "score": 604,
+      "comments": 218,
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "hn": "https://news.ycombinator.com/item?id=50965083"
+    },
+    {
+      "title": "Low Tech Webring Directory",
+      "score": 16,
+      "comments": 2,
+      "url": "https://emreed.net/LowTech_Directory",
+      "hn": "https://news.ycombinator.com/item?id=50966622"
+    },
+    {
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "score": 732,
+      "comments": 221,
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "hn": "https://news.ycombinator.com/item?id=50962809"
+    },
+    {
+      "title": "The Wastefulness of Tech",
+      "score": 268,
+      "comments": 187,
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "hn": "https://news.ycombinator.com/item?id=50964784"
+    },
+    {
+      "title": "Lisperati 1000 DIY handheld computer",
+      "score": 49,
+      "comments": 8,
+      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "hn": "https://news.ycombinator.com/item?id=50952429"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "score": 180,
+      "comments": 119,
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "hn": "https://news.ycombinator.com/item?id=50964854"
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "score": 1372,
+      "comments": 357,
+      "url": "https://project-elyx.github.io/ATor/",
+      "hn": "https://news.ycombinator.com/item?id=50955002"
+    },
+    {
+      "title": "Semantic Versioning Is Dead",
+      "score": 25,
+      "comments": 27,
+      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "hn": "https://news.ycombinator.com/item?id=50966255"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 33085,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "anthropics/rattle",
+      "stars": 18557,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 6076,
+      "lang": "JavaScript",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "stars": 4384,
+      "lang": "C",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defin",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 3867,
+      "lang": "Rust",
+      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms ca",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "stars": 3775,
+      "lang": "JavaScript",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, g",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 2226,
+      "lang": "JavaScript",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "nexu-io/opentv",
+      "stars": 1592,
+      "lang": "TypeScript",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templ",
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "stars": 1441,
+      "lang": "-",
+      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
+    },
+    {
+      "name": "51bodila/101-percent-of-astra-6.3",
+      "stars": 1244,
+      "lang": "PowerShell",
+      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md,",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-18",
+    "rates": {
+      "CNY": 6.7038,
+      "EUR": 0.93423,
+      "GBP": 0.78146,
+      "JPY": 161.5
+    }
+  },
+  "crypto": {
+    "btc": 47124,
+    "btc_24h": 3.6471827341522314,
+    "eth": 1561.3,
+    "eth_24h": 4.1130670029928895
+  }
+}

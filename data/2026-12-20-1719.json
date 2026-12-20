@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-20T17:19:35+00:00",
+  "local": "2026-12-21T01:19:35+08:00",
+  "hn": [
+    {
+      "title": "It's already too late",
+      "score": 121,
+      "comments": 47,
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "hn": "https://news.ycombinator.com/item?id=50978627"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "score": 979,
+      "comments": 411,
+      "url": "https://github.com/LEXUGE/robotic",
+      "hn": "https://news.ycombinator.com/item?id=50976255"
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "score": 258,
+      "comments": 130,
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "hn": "https://news.ycombinator.com/item?id=50975131"
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "score": 403,
+      "comments": 106,
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "hn": "https://news.ycombinator.com/item?id=50974454"
+    },
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "score": 20,
+      "comments": 1,
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "hn": "https://news.ycombinator.com/item?id=50977830"
+    },
+    {
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "score": 101,
+      "comments": 20,
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "hn": "https://news.ycombinator.com/item?id=50937697"
+    },
+    {
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "score": 64,
+      "comments": 8,
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "hn": "https://news.ycombinator.com/item?id=50965179"
+    },
+    {
+      "title": "We Still Need to Memorise",
+      "score": 194,
+      "comments": 78,
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "hn": "https://news.ycombinator.com/item?id=50945257"
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "score": 130,
+      "comments": 39,
+      "url": "https://mightycamera.com/pro",
+      "hn": "https://news.ycombinator.com/item?id=50939404"
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "score": 133,
+      "comments": 14,
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "hn": "https://news.ycombinator.com/item?id=50975293"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 35626,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "anthropics/rattle",
+      "stars": 24633,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "stars": 10251,
+      "lang": "-",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "stars": 7129,
+      "lang": "C",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defin",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "stars": 6497,
+      "lang": "JavaScript",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "stars": 5193,
+      "lang": "JavaScript",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, g",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 4364,
+      "lang": "Rust",
+      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 2378,
+      "lang": "JavaScript",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "stars": 2205,
+      "lang": "Python",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "name": "emberian/swarmholler",
+      "stars": 1865,
+      "lang": "Python",
+      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files",
+      "url": "https://github.com/emberian/swarmholler"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-18",
+    "rates": {
+      "CNY": 6.7038,
+      "EUR": 0.93423,
+      "GBP": 0.78146,
+      "JPY": 161.5
+    }
+  },
+  "crypto": {
+    "btc": 46769,
+    "btc_24h": -0.5407161152061156,
+    "eth": 1545.77,
+    "eth_24h": -0.8035535806147618
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-21T21:03:12+00:00",
+  "local": "2026-12-22T05:03:12+08:00",
+  "hn": [
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "score": 510,
+      "comments": 439,
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "hn": "https://news.ycombinator.com/item?id=50995718"
+    },
+    {
+      "title": "Pi Roam",
+      "score": 503,
+      "comments": 145,
+      "url": "https://pi.dev/roam",
+      "hn": "https://news.ycombinator.com/item?id=50993391"
+    },
+    {
+      "title": "Google Antigravity on Android and iOS",
+      "score": 211,
+      "comments": 82,
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "hn": "https://news.ycombinator.com/item?id=50994007"
+    },
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "score": 160,
+      "comments": 80,
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "hn": "https://news.ycombinator.com/item?id=50995436"
+    },
+    {
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "score": 50,
+      "comments": 25,
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "hn": "https://news.ycombinator.com/item?id=50995231"
+    },
+    {
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "score": 480,
+      "comments": 262,
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "hn": "https://news.ycombinator.com/item?id=50994244"
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "score": 213,
+      "comments": 69,
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "hn": "https://news.ycombinator.com/item?id=50992330"
+    },
+    {
+      "title": "Vending-Bench 3",
+      "score": 33,
+      "comments": 11,
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "hn": "https://news.ycombinator.com/item?id=50960488"
+    },
+    {
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "score": 48,
+      "comments": 15,
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "hn": "https://news.ycombinator.com/item?id=50994499"
+    },
+    {
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "score": 12,
+      "comments": 5,
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "hn": "https://news.ycombinator.com/item?id=50997088"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 38354,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "anthropics/rattle",
+      "stars": 29208,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "stars": 19225,
+      "lang": "-",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "stars": 9349,
+      "lang": "C",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defin",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "stars": 6170,
+      "lang": "JavaScript",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, g",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 4935,
+      "lang": "Rust",
+      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "stars": 2799,
+      "lang": "Python",
+      "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average ",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "stars": 2556,
+      "lang": "C++",
+      "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade t",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 2499,
+      "lang": "JavaScript",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "stars": 2292,
+      "lang": "Python",
+      "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-st",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-21",
+    "rates": {
+      "CNY": 6.7042,
+      "EUR": 0.93397,
+      "GBP": 0.78213,
+      "JPY": 161.62
+    }
+  },
+  "crypto": {
+    "btc": 44691,
+    "btc_24h": -4.085576251385293,
+    "eth": 1469.55,
+    "eth_24h": -4.939065076808135
+  }
+}

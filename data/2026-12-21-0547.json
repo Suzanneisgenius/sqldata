@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-21T05:47:46+00:00",
+  "local": "2026-12-21T13:47:46+08:00",
+  "hn": [
+    {
+      "title": "Goodbye, Anthropic",
+      "score": 870,
+      "comments": 401,
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "hn": "https://news.ycombinator.com/item?id=50983207"
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "score": 416,
+      "comments": 135,
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "hn": "https://news.ycombinator.com/item?id=50983657"
+    },
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "score": 152,
+      "comments": 71,
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "hn": "https://news.ycombinator.com/item?id=50984235"
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "score": 602,
+      "comments": 173,
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "hn": "https://news.ycombinator.com/item?id=50980867"
+    },
+    {
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "score": 114,
+      "comments": 44,
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "hn": "https://news.ycombinator.com/item?id=50983461"
+    },
+    {
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "score": 56,
+      "comments": 44,
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "hn": "https://news.ycombinator.com/item?id=50984976"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "score": 307,
+      "comments": 58,
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "hn": "https://news.ycombinator.com/item?id=50984048"
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "score": 458,
+      "comments": 1035,
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "hn": "https://news.ycombinator.com/item?id=50977627"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "score": 398,
+      "comments": 49,
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "hn": "https://news.ycombinator.com/item?id=50952276"
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "score": 379,
+      "comments": 182,
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "hn": "https://news.ycombinator.com/item?id=50983734"
+    }
+  ],
+  "github": [
+    {
+      "name": "walidboulanouar/freefall",
+      "stars": 36728,
+      "lang": "Python",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "anthropics/rattle",
+      "stars": 26720,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "stars": 14853,
+      "lang": "-",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "stars": 8007,
+      "lang": "C",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defin",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "stars": 5613,
+      "lang": "JavaScript",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, g",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "name": "ChipBeeRegister/Lossless-Scaling-2026",
+      "stars": 4880,
+      "lang": "HTML",
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality",
+      "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "stars": 4619,
+      "lang": "Rust",
+      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "stars": 2499,
+      "lang": "Python",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 2414,
+      "lang": "JavaScript",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "emberian/swarmholler",
+      "stars": 2092,
+      "lang": "Python",
+      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files",
+      "url": "https://github.com/emberian/swarmholler"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-18",
+    "rates": {
+      "CNY": 6.7038,
+      "EUR": 0.93423,
+      "GBP": 0.78146,
+      "JPY": 161.5
+    }
+  },
+  "crypto": {
+    "btc": 45579,
+    "btc_24h": -1.7206629754651437,
+    "eth": 1507.85,
+    "eth_24h": -2.252947080786056
+  }
+}

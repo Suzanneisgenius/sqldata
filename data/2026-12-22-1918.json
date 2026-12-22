@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-22T19:18:05+00:00",
+  "local": "2026-12-23T03:18:05+08:00",
+  "hn": [
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 753,
+      "comments": 148,
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn": "https://news.ycombinator.com/item?id=51008586"
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "score": 162,
+      "comments": 63,
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "hn": "https://news.ycombinator.com/item?id=51010508"
+    },
+    {
+      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+      "score": 56,
+      "comments": 14,
+      "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+      "hn": "https://news.ycombinator.com/item?id=51010736"
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "score": 107,
+      "comments": 64,
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "hn": "https://news.ycombinator.com/item?id=51010756"
+    },
+    {
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "score": 390,
+      "comments": 109,
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "hn": "https://news.ycombinator.com/item?id=51006911"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "score": 1545,
+      "comments": 465,
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "hn": "https://news.ycombinator.com/item?id=51002442"
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "score": 371,
+      "comments": 199,
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "hn": "https://news.ycombinator.com/item?id=51005157"
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "score": 404,
+      "comments": 202,
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "hn": "https://news.ycombinator.com/item?id=51009951"
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "score": 554,
+      "comments": 431,
+      "url": "https://aurorasilicon.org/",
+      "hn": "https://news.ycombinator.com/item?id=51006486"
+    },
+    {
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "score": 143,
+      "comments": 74,
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "hn": "https://news.ycombinator.com/item?id=50975459"
+    }
+  ],
+  "github": [
+    {
+      "name": "anthropics/rattle",
+      "stars": 31320,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "stars": 21703,
+      "lang": "-",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "stars": 10462,
+      "lang": "C",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defin",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "stars": 3264,
+      "lang": "C++",
+      "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade t",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "stars": 3007,
+      "lang": "Python",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependenc",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "stars": 2619,
+      "lang": "JavaScript",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "emberian/swarmholler",
+      "stars": 2400,
+      "lang": "Python",
+      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files",
+      "url": "https://github.com/emberian/swarmholler"
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 2383,
+      "lang": "Swift",
+      "desc": "",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "stars": 2232,
+      "lang": "Python",
+      "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-st",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "stars": 2033,
+      "lang": "Python",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of deli",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-22",
+    "rates": {
+      "CNY": 6.7065,
+      "EUR": 0.93545,
+      "GBP": 0.78212,
+      "JPY": 161.68
+    }
+  },
+  "crypto": {
+    "btc": 45181,
+    "btc_24h": 0.8833002916567948,
+    "eth": 1471.35,
+    "eth_24h": -0.4738040234496632
+  }
+}

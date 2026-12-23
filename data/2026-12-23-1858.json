@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-23T18:58:43+00:00",
+  "local": "2026-12-24T02:58:43+08:00",
+  "hn": [
+    {
+      "title": "Shellvetica",
+      "score": 342,
+      "comments": 71,
+      "url": "https://eieio.games/shellvetica/",
+      "hn": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "score": 56,
+      "comments": 20,
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "hn": "https://news.ycombinator.com/item?id=51026332"
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "score": 152,
+      "comments": 66,
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "hn": "https://news.ycombinator.com/item?id=51025260"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "score": 242,
+      "comments": 59,
+      "url": "https://github.com/erfanzar/inferrex",
+      "hn": "https://news.ycombinator.com/item?id=51022963"
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "score": 1502,
+      "comments": 649,
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "hn": "https://news.ycombinator.com/item?id=51019938"
+    },
+    {
+      "title": "What the hell happened to SkyMall's IP addresses?",
+      "score": 29,
+      "comments": 1,
+      "url": "https://quin.fyi/posts/skymall.html",
+      "hn": "https://news.ycombinator.com/item?id=51026488"
+    },
+    {
+      "title": "Inference Engineering for Decision Models",
+      "score": 31,
+      "comments": 1,
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "hn": "https://news.ycombinator.com/item?id=51025904"
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "score": 521,
+      "comments": 155,
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "hn": "https://news.ycombinator.com/item?id=51022703"
+    },
+    {
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "score": 15,
+      "comments": 2,
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "hn": "https://news.ycombinator.com/item?id=51026753"
+    },
+    {
+      "title": "Anthropic doesn't need you forever",
+      "score": 146,
+      "comments": 158,
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "hn": "https://news.ycombinator.com/item?id=51025030"
+    }
+  ],
+  "github": [
+    {
+      "name": "anthropics/rattle",
+      "stars": 32264,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "stars": 23326,
+      "lang": "-",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "stars": 10967,
+      "lang": "C",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defin",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 3451,
+      "lang": "Python",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "stars": 3410,
+      "lang": "Python",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependenc",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "stars": 2239,
+      "lang": "Python",
+      "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-st",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "stars": 2078,
+      "lang": "Python",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of deli",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "stars": 1767,
+      "lang": "TypeScript",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 fronti",
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "name": "51bodila/101-percent-of-astra-6.3",
+      "stars": 1557,
+      "lang": "PowerShell",
+      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md,",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "stars": 1529,
+      "lang": "Swift",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands ",
+      "url": "https://github.com/PycKamil/skyfall"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-23",
+    "rates": {
+      "CNY": 6.703,
+      "EUR": 0.9365,
+      "GBP": 0.78357,
+      "JPY": 161.76
+    }
+  },
+  "crypto": {
+    "btc": 46899,
+    "btc_24h": 3.683026369922788,
+    "eth": 1510.76,
+    "eth_24h": 2.605843710905759
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-23T06:08:20+00:00",
+  "local": "2026-12-23T14:08:20+08:00",
+  "hn": [
+    {
+      "title": "Starship Caught",
+      "score": 1314,
+      "comments": 712,
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "hn": "https://news.ycombinator.com/item?id=51012156"
+    },
+    {
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "score": 49,
+      "comments": 1,
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "hn": "https://news.ycombinator.com/item?id=51018472"
+    },
+    {
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "score": 682,
+      "comments": 80,
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "hn": "https://news.ycombinator.com/item?id=51008888"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 1421,
+      "comments": 278,
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn": "https://news.ycombinator.com/item?id=51008586"
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "score": 425,
+      "comments": 191,
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "hn": "https://news.ycombinator.com/item?id=51012951"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "score": 341,
+      "comments": 32,
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "hn": "https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "score": 234,
+      "comments": 54,
+      "url": "https://mistral.ai/pricing/",
+      "hn": "https://news.ycombinator.com/item?id=51014479"
+    },
+    {
+      "title": "New York governor vetoes threat to the open web",
+      "score": 390,
+      "comments": 99,
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "hn": "https://news.ycombinator.com/item?id=50998293"
+    },
+    {
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "score": 25,
+      "comments": 5,
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "hn": "https://news.ycombinator.com/item?id=51018481"
+    },
+    {
+      "title": "The bitter lesson is still upon us",
+      "score": 56,
+      "comments": 18,
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "hn": "https://news.ycombinator.com/item?id=51017768"
+    }
+  ],
+  "github": [
+    {
+      "name": "anthropics/rattle",
+      "stars": 31749,
+      "lang": "Rust",
+      "desc": "",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "stars": 22450,
+      "lang": "-",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "stars": 10694,
+      "lang": "C",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defin",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "stars": 3180,
+      "lang": "Python",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependenc",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 2865,
+      "lang": "Python",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "stars": 2237,
+      "lang": "Python",
+      "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-st",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "stars": 2059,
+      "lang": "Python",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of deli",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "stars": 1741,
+      "lang": "TypeScript",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 fronti",
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "name": "51bodila/101-percent-of-astra-6.3",
+      "stars": 1547,
+      "lang": "PowerShell",
+      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md,",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    },
+    {
+      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "stars": 1447,
+      "lang": "-",
+      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-22",
+    "rates": {
+      "CNY": 6.7065,
+      "EUR": 0.93545,
+      "GBP": 0.78212,
+      "JPY": 161.68
+    }
+  },
+  "crypto": {
+    "btc": 47098,
+    "btc_24h": 5.198558128343621,
+    "eth": 1520.42,
+    "eth_24h": 4.083185936024909
+  }
+}

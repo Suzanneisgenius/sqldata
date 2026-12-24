@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-24T18:43:24+00:00",
+  "local": "2026-12-25T02:43:24+08:00",
+  "hn": [
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "score": 242,
+      "comments": 108,
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "hn": "https://news.ycombinator.com/item?id=51039008"
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "score": 69,
+      "comments": 7,
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "hn": "https://news.ycombinator.com/item?id=51027595"
+    },
+    {
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "score": 60,
+      "comments": 3,
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "hn": "https://news.ycombinator.com/item?id=51040075"
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "score": 394,
+      "comments": 860,
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "hn": "https://news.ycombinator.com/item?id=51036098"
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "score": 26,
+      "comments": 4,
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "hn": "https://news.ycombinator.com/item?id=50991550"
+    },
+    {
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "score": 6,
+      "comments": 2,
+      "url": "https://github.com/margelo/nitro-ui",
+      "hn": "https://news.ycombinator.com/item?id=51041036"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "score": 870,
+      "comments": 511,
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "hn": "https://news.ycombinator.com/item?id=51036170"
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "score": 404,
+      "comments": 117,
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "hn": "https://news.ycombinator.com/item?id=51039205"
+    },
+    {
+      "title": "Show HN: Say Sans – see how English sounds",
+      "score": 22,
+      "comments": 11,
+      "url": "https://adam.am/saysans/",
+      "hn": "https://news.ycombinator.com/item?id=51028540"
+    },
+    {
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "score": 22,
+      "comments": 5,
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "hn": "https://news.ycombinator.com/item?id=51028723"
+    }
+  ],
+  "github": [
+    {
+      "name": "the-shop/mitnc",
+      "stars": 24020,
+      "lang": "-",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 4125,
+      "lang": "Python",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "stars": 3796,
+      "lang": "Python",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependenc",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "stars": 2556,
+      "lang": "Swift",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands ",
+      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+      "name": "Taichu-AI/ZDTaichu5.1-4B",
+      "stars": 2517,
+      "lang": "Python",
+      "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Ho",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "stars": 2144,
+      "lang": "Python",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of deli",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "stars": 1857,
+      "lang": "-",
+      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and t",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "stars": 1794,
+      "lang": "TypeScript",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 fronti",
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "name": "vunokfertoas/codex-jailbreak",
+      "stars": 1549,
+      "lang": "Python",
+      "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、code",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak"
+    },
+    {
+      "name": "RitOnchain/opentick",
+      "stars": 1521,
+      "lang": "HTML",
+      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 1",
+      "url": "https://github.com/RitOnchain/opentick"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-24",
+    "rates": {
+      "CNY": 6.6791,
+      "EUR": 0.93502,
+      "GBP": 0.78278,
+      "JPY": 161.95
+    }
+  },
+  "crypto": {
+    "btc": 48603,
+    "btc_24h": 3.609719743565107,
+    "eth": 1544.48,
+    "eth_24h": 2.243312905391555
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-24T06:14:55+00:00",
+  "local": "2026-12-24T14:14:55+08:00",
+  "hn": [
+    {
+      "title": "A sonnet for another machine",
+      "score": 301,
+      "comments": 303,
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "hn": "https://news.ycombinator.com/item?id=51032133"
+    },
+    {
+      "title": "We are entering the software singularity",
+      "score": 582,
+      "comments": 856,
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "hn": "https://news.ycombinator.com/item?id=50999769"
+    },
+    {
+      "title": "Shellvetica",
+      "score": 1009,
+      "comments": 140,
+      "url": "https://eieio.games/shellvetica/",
+      "hn": "https://news.ycombinator.com/item?id=51025885"
+    },
+    {
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "score": 83,
+      "comments": 48,
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "hn": "https://news.ycombinator.com/item?id=51010247"
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "score": 227,
+      "comments": 80,
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "hn": "https://news.ycombinator.com/item?id=51030851"
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "score": 367,
+      "comments": 197,
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "hn": "https://news.ycombinator.com/item?id=51030873"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "score": 397,
+      "comments": 186,
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "hn": "https://news.ycombinator.com/item?id=51026332"
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "score": 174,
+      "comments": 97,
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "hn": "https://news.ycombinator.com/item?id=51029028"
+    },
+    {
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "score": 19,
+      "comments": 3,
+      "url": "https://paulirish.github.io/chromatype/",
+      "hn": "https://news.ycombinator.com/item?id=51016384"
+    },
+    {
+      "title": "OpenAI just banned Codex from composing music through code",
+      "score": 31,
+      "comments": 12,
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "hn": "https://news.ycombinator.com/item?id=51033607"
+    }
+  ],
+  "github": [
+    {
+      "name": "the-shop/mitnc",
+      "stars": 23646,
+      "lang": "-",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 3772,
+      "lang": "Python",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "stars": 3581,
+      "lang": "Python",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependenc",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "stars": 2172,
+      "lang": "Swift",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands ",
+      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "stars": 2100,
+      "lang": "Python",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of deli",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "stars": 1777,
+      "lang": "TypeScript",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 fronti",
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "name": "RitOnchain/opentick",
+      "stars": 1481,
+      "lang": "HTML",
+      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 1",
+      "url": "https://github.com/RitOnchain/opentick"
+    },
+    {
+      "name": "whstudio123/ChipCell",
+      "stars": 1095,
+      "lang": "C",
+      "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM ",
+      "url": "https://github.com/whstudio123/ChipCell"
+    },
+    {
+      "name": "qybaihe/skyphone",
+      "stars": 1007,
+      "lang": "Rust",
+      "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to Cha",
+      "url": "https://github.com/qybaihe/skyphone"
+    },
+    {
+      "name": "soci-art/3uFPSync-iOS",
+      "stars": 978,
+      "lang": "Swift",
+      "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync wi",
+      "url": "https://github.com/soci-art/3uFPSync-iOS"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-23",
+    "rates": {
+      "CNY": 6.703,
+      "EUR": 0.9365,
+      "GBP": 0.78357,
+      "JPY": 161.76
+    }
+  },
+  "crypto": {
+    "btc": 47760,
+    "btc_24h": 1.3733670694753362,
+    "eth": 1543.86,
+    "eth_24h": 1.5670010215234509
+  }
+}

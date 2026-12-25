@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-25T06:14:02+00:00",
+  "local": "2026-12-25T14:14:02+08:00",
+  "hn": [
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "score": 1335,
+      "comments": 457,
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "hn": "https://news.ycombinator.com/item?id=51027595"
+    },
+    {
+      "title": "What's New in Ruby 4.1",
+      "score": 84,
+      "comments": 16,
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "hn": "https://news.ycombinator.com/item?id=51045612"
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "score": 902,
+      "comments": 130,
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "hn": "https://news.ycombinator.com/item?id=50991550"
+    },
+    {
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "score": 452,
+      "comments": 121,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "hn": "https://news.ycombinator.com/item?id=51041924"
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "score": 61,
+      "comments": 9,
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "hn": "https://news.ycombinator.com/item?id=51046440"
+    },
+    {
+      "title": "Zerotier Data Security Incident",
+      "score": 64,
+      "comments": 34,
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "hn": "https://news.ycombinator.com/item?id=51045551"
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "score": 235,
+      "comments": 70,
+      "url": "https://calif.io/research/airdrop",
+      "hn": "https://news.ycombinator.com/item?id=51043148"
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "score": 1151,
+      "comments": 360,
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "hn": "https://news.ycombinator.com/item?id=51039205"
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "score": 470,
+      "comments": 214,
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "hn": "https://news.ycombinator.com/item?id=51039008"
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "score": 761,
+      "comments": 1056,
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "hn": "https://news.ycombinator.com/item?id=51036098"
+    }
+  ],
+  "github": [
+    {
+      "name": "the-shop/mitnc",
+      "stars": 24292,
+      "lang": "-",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 4328,
+      "lang": "Python",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "stars": 2739,
+      "lang": "Swift",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands ",
+      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+      "name": "yetone/alma",
+      "stars": 2493,
+      "lang": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "stars": 2180,
+      "lang": "-",
+      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and t",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "stars": 2166,
+      "lang": "Python",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of deli",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "stars": 1799,
+      "lang": "TypeScript",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 fronti",
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "name": "vunokfertoas/codex-jailbreak",
+      "stars": 1559,
+      "lang": "Python",
+      "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、code",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak"
+    },
+    {
+      "name": "RitOnchain/opentick",
+      "stars": 1547,
+      "lang": "HTML",
+      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 1",
+      "url": "https://github.com/RitOnchain/opentick"
+    },
+    {
+      "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "stars": 1218,
+      "lang": "TypeScript",
+      "desc": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agen",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-24",
+    "rates": {
+      "CNY": 6.6791,
+      "EUR": 0.93502,
+      "GBP": 0.78278,
+      "JPY": 161.95
+    }
+  },
+  "crypto": {
+    "btc": 49747,
+    "btc_24h": 4.14743445426046,
+    "eth": 1574.48,
+    "eth_24h": 1.9863709435963977
+  }
+}

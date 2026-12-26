@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-26T17:39:35+00:00",
+  "local": "2026-12-27T01:39:35+08:00",
+  "hn": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "score": 159,
+      "comments": 68,
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hn": "https://news.ycombinator.com/item?id=51062875"
+    },
+    {
+      "title": "Everyone is building something and no one is using anything",
+      "score": 382,
+      "comments": 282,
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "hn": "https://news.ycombinator.com/item?id=51061881"
+    },
+    {
+      "title": "Global Blackboard service outage due to security incident",
+      "score": 44,
+      "comments": 8,
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "hn": "https://news.ycombinator.com/item?id=51062716"
+    },
+    {
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "score": 221,
+      "comments": 69,
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "hn": "https://news.ycombinator.com/item?id=51062162"
+    },
+    {
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "score": 62,
+      "comments": 39,
+      "url": "https://status.gem.com",
+      "hn": "https://news.ycombinator.com/item?id=51061402"
+    },
+    {
+      "title": "Simpler, Faster, Alternative to Nix",
+      "score": 203,
+      "comments": 105,
+      "url": "https://namios.dev/#",
+      "hn": "https://news.ycombinator.com/item?id=51060641"
+    },
+    {
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "score": 180,
+      "comments": 51,
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "hn": "https://news.ycombinator.com/item?id=51059526"
+    },
+    {
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "score": 23,
+      "comments": 10,
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "hn": "https://news.ycombinator.com/item?id=51063238"
+    },
+    {
+      "title": "Freenet 1.0",
+      "score": 1331,
+      "comments": 487,
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "hn": "https://news.ycombinator.com/item?id=51052051"
+    },
+    {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "score": 126,
+      "comments": 88,
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "hn": "https://news.ycombinator.com/item?id=51062125"
+    }
+  ],
+  "github": [
+    {
+      "name": "yetone/alma",
+      "stars": 6068,
+      "lang": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "fursonek/smooth",
+      "stars": 5550,
+      "lang": "Rust",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 4910,
+      "lang": "Python",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 2327,
+      "lang": "C",
+      "desc": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "stars": 1721,
+      "lang": "-",
+      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 1645,
+      "lang": "JavaScript",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "vunokfertoas/codex-jailbreak",
+      "stars": 1589,
+      "lang": "Python",
+      "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、code",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak"
+    },
+    {
+      "name": "whstudio123/ChipCell",
+      "stars": 1232,
+      "lang": "C",
+      "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM ",
+      "url": "https://github.com/whstudio123/ChipCell"
+    },
+    {
+      "name": "pingdotgg/t3os",
+      "stars": 1229,
+      "lang": "Python",
+      "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "url": "https://github.com/pingdotgg/t3os"
+    },
+    {
+      "name": "qybaihe/skyphone",
+      "stars": 1217,
+      "lang": "Rust",
+      "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to Cha",
+      "url": "https://github.com/qybaihe/skyphone"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-24",
+    "rates": {
+      "CNY": 6.6791,
+      "EUR": 0.93502,
+      "GBP": 0.78278,
+      "JPY": 161.95
+    }
+  },
+  "crypto": {
+    "btc": 49362,
+    "btc_24h": 0.00014306724302670402,
+    "eth": 1577.36,
+    "eth_24h": 0.5196280479067207
+  }
+}

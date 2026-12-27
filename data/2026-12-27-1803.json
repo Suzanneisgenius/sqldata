@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-27T18:03:15+00:00",
+  "local": "2026-12-28T02:03:15+08:00",
+  "hn": [
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "score": 191,
+      "comments": 116,
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "hn": "https://news.ycombinator.com/item?id=51073598"
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "score": 115,
+      "comments": 47,
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "hn": "https://news.ycombinator.com/item?id=51074546"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "score": 394,
+      "comments": 127,
+      "url": "https://eprint.iacr.org/2026/3595",
+      "hn": "https://news.ycombinator.com/item?id=51072633"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "score": 165,
+      "comments": 22,
+      "url": "https://tinyapps.org/",
+      "hn": "https://news.ycombinator.com/item?id=51073734"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "score": 46,
+      "comments": 10,
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "hn": "https://news.ycombinator.com/item?id=51075712"
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "score": 82,
+      "comments": 28,
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "hn": "https://news.ycombinator.com/item?id=51074580"
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "score": 319,
+      "comments": 131,
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "hn": "https://news.ycombinator.com/item?id=51072336"
+    },
+    {
+      "title": "I spent 4 days trying to fake a human mouse",
+      "score": 226,
+      "comments": 68,
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "hn": "https://news.ycombinator.com/item?id=51035710"
+    },
+    {
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "score": 60,
+      "comments": 18,
+      "url": "https://github.com/LewisOrton/tailremote",
+      "hn": "https://news.ycombinator.com/item?id=51036693"
+    },
+    {
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "score": 196,
+      "comments": 218,
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "hn": "https://news.ycombinator.com/item?id=51073273"
+    }
+  ],
+  "github": [
+    {
+      "name": "fursonek/smooth",
+      "stars": 8244,
+      "lang": "Rust",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "name": "yetone/alma",
+      "stars": 6747,
+      "lang": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 5354,
+      "lang": "Python",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 4180,
+      "lang": "C",
+      "desc": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 3038,
+      "lang": "JavaScript",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "stars": 2811,
+      "lang": "-",
+      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+    },
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 2441,
+      "lang": "-",
+      "desc": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video genera",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+    },
+    {
+      "name": "jualatikah/rob",
+      "stars": 2211,
+      "lang": "CSS",
+      "desc": "",
+      "url": "https://github.com/jualatikah/rob"
+    },
+    {
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "stars": 1639,
+      "lang": "HTML",
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality",
+      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "vunokfertoas/codex-jailbreak",
+      "stars": 1615,
+      "lang": "Python",
+      "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、code",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-24",
+    "rates": {
+      "CNY": 6.6791,
+      "EUR": 0.93502,
+      "GBP": 0.78278,
+      "JPY": 161.95
+    }
+  },
+  "crypto": {
+    "btc": 50123,
+    "btc_24h": 1.476024137502917,
+    "eth": 1609.28,
+    "eth_24h": 1.9194114690929205
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-27T05:52:57+00:00",
+  "local": "2026-12-27T13:52:57+08:00",
+  "hn": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "score": 915,
+      "comments": 371,
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hn": "https://news.ycombinator.com/item?id=51062875"
+    },
+    {
+      "title": "New Model Decay",
+      "score": 24,
+      "comments": 18,
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "hn": "https://news.ycombinator.com/item?id=51070318"
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "score": 143,
+      "comments": 7,
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "hn": "https://news.ycombinator.com/item?id=51065904"
+    },
+    {
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "score": 24,
+      "comments": 17,
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "hn": "https://news.ycombinator.com/item?id=51070087"
+    },
+    {
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "score": 11,
+      "comments": 2,
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "hn": "https://news.ycombinator.com/item?id=51070392"
+    },
+    {
+      "title": "Dither is a programming language for creative coding",
+      "score": 24,
+      "comments": 2,
+      "url": "https://dither-lang.netlify.app/",
+      "hn": "https://news.ycombinator.com/item?id=51070142"
+    },
+    {
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "score": 18,
+      "comments": 1,
+      "url": "https://osaidefense.org/",
+      "hn": "https://news.ycombinator.com/item?id=51070257"
+    },
+    {
+      "title": "Parrot – Find tests that pass without testing anything",
+      "score": 13,
+      "comments": 0,
+      "url": "https://github.com/ghassan-gaidi/parrot",
+      "hn": "https://news.ycombinator.com/item?id=51070233"
+    },
+    {
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "score": 1535,
+      "comments": 1085,
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "hn": "https://news.ycombinator.com/item?id=51061881"
+    },
+    {
+      "title": "Show HN: An ESP32 Car Gauge",
+      "score": 39,
+      "comments": 12,
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "hn": "https://news.ycombinator.com/item?id=51069573"
+    }
+  ],
+  "github": [
+    {
+      "name": "fursonek/smooth",
+      "stars": 6710,
+      "lang": "Rust",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "name": "yetone/alma",
+      "stars": 6286,
+      "lang": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 5045,
+      "lang": "Python",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 3282,
+      "lang": "C",
+      "desc": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 2342,
+      "lang": "JavaScript",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "stars": 2277,
+      "lang": "-",
+      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+    },
+    {
+      "name": "jualatikah/rob",
+      "stars": 1618,
+      "lang": "CSS",
+      "desc": "",
+      "url": "https://github.com/jualatikah/rob"
+    },
+    {
+      "name": "vunokfertoas/codex-jailbreak",
+      "stars": 1599,
+      "lang": "Python",
+      "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、code",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak"
+    },
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 1550,
+      "lang": "-",
+      "desc": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video genera",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+    },
+    {
+      "name": "pingdotgg/t3os",
+      "stars": 1410,
+      "lang": "Python",
+      "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "url": "https://github.com/pingdotgg/t3os"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-24",
+    "rates": {
+      "CNY": 6.6791,
+      "EUR": 0.93502,
+      "GBP": 0.78278,
+      "JPY": 161.95
+    }
+  },
+  "crypto": {
+    "btc": 49233,
+    "btc_24h": 0.531932060009635,
+    "eth": 1578.02,
+    "eth_24h": 1.1546055441626724
+  }
+}

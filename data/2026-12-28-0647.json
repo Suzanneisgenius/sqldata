@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-28T06:47:47+00:00",
+  "local": "2026-12-28T14:47:47+08:00",
+  "hn": [
+    {
+      "title": "Writing Leads to Thinking",
+      "score": 177,
+      "comments": 35,
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "hn": "https://news.ycombinator.com/item?id=51081074"
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "score": 372,
+      "comments": 201,
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "hn": "https://news.ycombinator.com/item?id=51080048"
+    },
+    {
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "score": 57,
+      "comments": 3,
+      "url": "https://it.arizona.edu/incident",
+      "hn": "https://news.ycombinator.com/item?id=51081476"
+    },
+    {
+      "title": "Pulling up the ladder, locking down the future",
+      "score": 1327,
+      "comments": 584,
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "hn": "https://news.ycombinator.com/item?id=51074546"
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "score": 887,
+      "comments": 246,
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "hn": "https://news.ycombinator.com/item?id=51080837"
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "score": 121,
+      "comments": 48,
+      "url": "https://status.ansible.community",
+      "hn": "https://news.ycombinator.com/item?id=51079983"
+    },
+    {
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "score": 80,
+      "comments": 174,
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "hn": "https://news.ycombinator.com/item?id=51080177"
+    },
+    {
+      "title": "FM Radio Cartridge for Game Boy",
+      "score": 28,
+      "comments": 0,
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "hn": "https://news.ycombinator.com/item?id=51081936"
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "score": 98,
+      "comments": 57,
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "hn": "https://news.ycombinator.com/item?id=51079804"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "score": 537,
+      "comments": 95,
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "hn": "https://news.ycombinator.com/item?id=51075712"
+    }
+  ],
+  "github": [
+    {
+      "name": "fursonek/smooth",
+      "stars": 9363,
+      "lang": "Rust",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "name": "yetone/alma",
+      "stars": 7258,
+      "lang": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 4859,
+      "lang": "C",
+      "desc": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 3549,
+      "lang": "JavaScript",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "stars": 3096,
+      "lang": "-",
+      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+    },
+    {
+      "name": "jualatikah/rob",
+      "stars": 2633,
+      "lang": "CSS",
+      "desc": "",
+      "url": "https://github.com/jualatikah/rob"
+    },
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 2615,
+      "lang": "-",
+      "desc": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video genera",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "stars": 1725,
+      "lang": "C++",
+      "desc": "FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "stars": 1645,
+      "lang": "HTML",
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality",
+      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop"
+    },
+    {
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "stars": 1505,
+      "lang": "JavaScript",
+      "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-24",
+    "rates": {
+      "CNY": 6.6791,
+      "EUR": 0.93502,
+      "GBP": 0.78278,
+      "JPY": 161.95
+    }
+  },
+  "crypto": {
+    "btc": 48233,
+    "btc_24h": -2.1867861284635395,
+    "eth": 1545.59,
+    "eth_24h": -2.2189331941014263
+  }
+}

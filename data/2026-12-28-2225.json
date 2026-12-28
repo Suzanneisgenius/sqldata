@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-28T22:25:56+00:00",
+  "local": "2026-12-29T06:25:56+08:00",
+  "hn": [
+    {
+      "title": "Time to DeClaude",
+      "score": 549,
+      "comments": 99,
+      "url": "https://de-claude.net/",
+      "hn": "https://news.ycombinator.com/item?id=51093837"
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "score": 361,
+      "comments": 161,
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "hn": "https://news.ycombinator.com/item?id=51093501"
+    },
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "score": 309,
+      "comments": 99,
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "hn": "https://news.ycombinator.com/item?id=51093851"
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "score": 181,
+      "comments": 48,
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "hn": "https://news.ycombinator.com/item?id=51092981"
+    },
+    {
+      "title": "Claymation with Three.js",
+      "score": 492,
+      "comments": 87,
+      "url": "https://github.com/fournarin/claymation",
+      "hn": "https://news.ycombinator.com/item?id=51090336"
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "score": 351,
+      "comments": 79,
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "hn": "https://news.ycombinator.com/item?id=51090466"
+    },
+    {
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "score": 59,
+      "comments": 8,
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "hn": "https://news.ycombinator.com/item?id=51093891"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "score": 122,
+      "comments": 51,
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "hn": "https://news.ycombinator.com/item?id=51093131"
+    },
+    {
+      "title": "Mosquito biting preferences at a large music festival",
+      "score": 63,
+      "comments": 32,
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "hn": "https://news.ycombinator.com/item?id=51092939"
+    },
+    {
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "score": 54,
+      "comments": 21,
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "hn": "https://news.ycombinator.com/item?id=51093092"
+    }
+  ],
+  "github": [
+    {
+      "name": "fursonek/smooth",
+      "stars": 10563,
+      "lang": "Rust",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "name": "yetone/alma",
+      "stars": 7657,
+      "lang": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 5814,
+      "lang": "C",
+      "desc": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 4216,
+      "lang": "JavaScript",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 2613,
+      "lang": "-",
+      "desc": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video genera",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+    },
+    {
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "stars": 2425,
+      "lang": "JavaScript",
+      "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+    },
+    {
+      "name": "canaone-ca/canada-one",
+      "stars": 1960,
+      "lang": "JavaScript",
+      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, wea",
+      "url": "https://github.com/canaone-ca/canada-one"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "stars": 1909,
+      "lang": "C++",
+      "desc": "FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 1706,
+      "lang": "C++",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "stars": 1473,
+      "lang": "Swift",
+      "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "url": "https://github.com/brocketdesign/cat-cursor"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-28",
+    "rates": {
+      "CNY": 6.6831,
+      "EUR": 0.93659,
+      "GBP": 0.78241,
+      "JPY": 162.57
+    }
+  },
+  "crypto": {
+    "btc": 48580,
+    "btc_24h": -2.1144357961978826,
+    "eth": 1556.14,
+    "eth_24h": -2.011766820059048
+  }
+}

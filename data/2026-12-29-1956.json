@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-29T19:56:23+00:00",
+  "local": "2026-12-30T03:56:23+08:00",
+  "hn": [
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "score": 1174,
+      "comments": 611,
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hn": "https://news.ycombinator.com/item?id=51104011"
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "score": 306,
+      "comments": 106,
+      "url": "https://380kv.eu/",
+      "hn": "https://news.ycombinator.com/item?id=51106419"
+    },
+    {
+      "title": "SBCL 2.7.0 Released",
+      "score": 37,
+      "comments": 5,
+      "url": "https://sbcl.org/news.html#2.7.0",
+      "hn": "https://news.ycombinator.com/item?id=51108402"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "score": 306,
+      "comments": 78,
+      "url": "https://github.com/simeronAI/marlin",
+      "hn": "https://news.ycombinator.com/item?id=51105330"
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "score": 612,
+      "comments": 346,
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "hn": "https://news.ycombinator.com/item?id=51102198"
+    },
+    {
+      "title": "Building language models from scratch [video]",
+      "score": 146,
+      "comments": 14,
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "hn": "https://news.ycombinator.com/item?id=51106023"
+    },
+    {
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "score": 64,
+      "comments": 10,
+      "url": "https://github.com/kpdyer/dualcoll",
+      "hn": "https://news.ycombinator.com/item?id=51107070"
+    },
+    {
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "score": 203,
+      "comments": 92,
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "hn": "https://news.ycombinator.com/item?id=51107845"
+    },
+    {
+      "title": "The great de-skilling of tech workers",
+      "score": 66,
+      "comments": 53,
+      "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+      "hn": "https://news.ycombinator.com/item?id=51107861"
+    },
+    {
+      "title": "Discovery of radio emission from the exoplanet β Pictoris b",
+      "score": 19,
+      "comments": 5,
+      "url": "https://arxiv.org/abs/2609.16720",
+      "hn": "https://news.ycombinator.com/item?id=51108037"
+    }
+  ],
+  "github": [
+    {
+      "name": "fursonek/smooth",
+      "stars": 11883,
+      "lang": "Rust",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "name": "yetone/alma",
+      "stars": 8023,
+      "lang": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 6735,
+      "lang": "C",
+      "desc": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 4852,
+      "lang": "JavaScript",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 3487,
+      "lang": "-",
+      "desc": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video genera",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
+    },
+    {
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "stars": 3067,
+      "lang": "JavaScript",
+      "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 2303,
+      "lang": "C++",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2061,
+      "lang": "TypeScript",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "stars": 2049,
+      "lang": "C",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "stars": 2037,
+      "lang": "C++",
+      "desc": "FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-29",
+    "rates": {
+      "CNY": 6.6726,
+      "EUR": 0.93791,
+      "GBP": 0.78236,
+      "JPY": 162.79
+    }
+  },
+  "crypto": {
+    "btc": 47784,
+    "btc_24h": -1.5245335484110547,
+    "eth": 1528.89,
+    "eth_24h": -1.2010544887154095
+  }
+}

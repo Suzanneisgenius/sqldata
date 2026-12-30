@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-30T06:39:17+00:00",
+  "local": "2026-12-30T14:39:17+08:00",
+  "hn": [
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "score": 971,
+      "comments": 398,
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "hn": "https://news.ycombinator.com/item?id=51109070"
+    },
+    {
+      "title": "France's National Assembly website defaced",
+      "score": 88,
+      "comments": 16,
+      "url": "https://www.assemblee-nationale.fr/",
+      "hn": "https://news.ycombinator.com/item?id=51114179"
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "score": 475,
+      "comments": 341,
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "hn": "https://news.ycombinator.com/item?id=51109767"
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "score": 234,
+      "comments": 22,
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "hn": "https://news.ycombinator.com/item?id=51111927"
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "score": 657,
+      "comments": 275,
+      "url": "https://380kv.eu/",
+      "hn": "https://news.ycombinator.com/item?id=51106419"
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "score": 261,
+      "comments": 33,
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "hn": "https://news.ycombinator.com/item?id=51106581"
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "score": 213,
+      "comments": 111,
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "hn": "https://news.ycombinator.com/item?id=51105149"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "score": 111,
+      "comments": 46,
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "hn": "https://news.ycombinator.com/item?id=51114459"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "score": 212,
+      "comments": 35,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "hn": "https://news.ycombinator.com/item?id=51109304"
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "score": 460,
+      "comments": 326,
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "hn": "https://news.ycombinator.com/item?id=51110905"
+    }
+  ],
+  "github": [
+    {
+      "name": "fursonek/smooth",
+      "stars": 12397,
+      "lang": "Rust",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "name": "yetone/alma",
+      "stars": 8131,
+      "lang": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 7098,
+      "lang": "C",
+      "desc": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 5091,
+      "lang": "JavaScript",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "stars": 2730,
+      "lang": "C",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 2664,
+      "lang": "C++",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2092,
+      "lang": "TypeScript",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "stars": 2080,
+      "lang": "C++",
+      "desc": "FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "name": "canaone-ca/canada-one",
+      "stars": 1954,
+      "lang": "JavaScript",
+      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, wea",
+      "url": "https://github.com/canaone-ca/canada-one"
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "stars": 1882,
+      "lang": "Kotlin",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-29",
+    "rates": {
+      "CNY": 6.6726,
+      "EUR": 0.93791,
+      "GBP": 0.78236,
+      "JPY": 162.79
+    }
+  },
+  "crypto": {
+    "btc": 48581,
+    "btc_24h": -0.7776857897005264,
+    "eth": 1572.32,
+    "eth_24h": -0.032064803441610924
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-30T23:29:25+00:00",
+  "local": "2026-12-31T07:29:25+08:00",
+  "hn": [
+    {
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "score": 89,
+      "comments": 17,
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "hn": "https://news.ycombinator.com/item?id=51125724"
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "score": 816,
+      "comments": 408,
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "hn": "https://news.ycombinator.com/item?id=51120999"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "score": 626,
+      "comments": 133,
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "hn": "https://news.ycombinator.com/item?id=51120884"
+    },
+    {
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "score": 82,
+      "comments": 14,
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "hn": "https://news.ycombinator.com/item?id=51125003"
+    },
+    {
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "score": 49,
+      "comments": 8,
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "hn": "https://news.ycombinator.com/item?id=51125212"
+    },
+    {
+      "title": "How to Install Anubis on SteamOS",
+      "score": 16,
+      "comments": 5,
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "hn": "https://news.ycombinator.com/item?id=51125868"
+    },
+    {
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "score": 27,
+      "comments": 3,
+      "url": "https://arxiv.org/abs/2612.40127",
+      "hn": "https://news.ycombinator.com/item?id=51125566"
+    },
+    {
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "score": 255,
+      "comments": 90,
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "hn": "https://news.ycombinator.com/item?id=51123718"
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "score": 272,
+      "comments": 165,
+      "url": "https://chuck.is/usb-c/",
+      "hn": "https://news.ycombinator.com/item?id=51121362"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "score": 340,
+      "comments": 112,
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn": "https://news.ycombinator.com/item?id=51120843"
+    }
+  ],
+  "github": [
+    {
+      "name": "fursonek/smooth",
+      "stars": 13170,
+      "lang": "Rust",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "name": "yetone/alma",
+      "stars": 8263,
+      "lang": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 7701,
+      "lang": "C",
+      "desc": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 5508,
+      "lang": "JavaScript",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "stars": 3616,
+      "lang": "Rust",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 3321,
+      "lang": "C++",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "stars": 2658,
+      "lang": "Kotlin",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "name": "constantterm/gln",
+      "stars": 2458,
+      "lang": "Lean",
+      "desc": "",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "stars": 2138,
+      "lang": "C++",
+      "desc": "FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2125,
+      "lang": "TypeScript",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-30",
+    "rates": {
+      "CNY": 6.6621,
+      "EUR": 0.94366,
+      "GBP": 0.78747,
+      "JPY": 162.53
+    }
+  },
+  "crypto": {
+    "btc": 49771,
+    "btc_24h": 3.538103503826493,
+    "eth": 1581.74,
+    "eth_24h": 2.9647822684241607
+  }
+}

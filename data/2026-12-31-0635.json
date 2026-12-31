@@ -1,0 +1,163 @@
+{
+  "utc": "2026-12-31T06:35:17+00:00",
+  "local": "2026-12-31T14:35:17+08:00",
+  "hn": [
+    {
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "score": 103,
+      "comments": 18,
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "hn": "https://news.ycombinator.com/item?id=51129158"
+    },
+    {
+      "title": "Request Your Claude Data",
+      "score": 197,
+      "comments": 21,
+      "url": "https://declauding.org/",
+      "hn": "https://news.ycombinator.com/item?id=51128612"
+    },
+    {
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "score": 481,
+      "comments": 316,
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "hn": "https://news.ycombinator.com/item?id=51125724"
+    },
+    {
+      "title": "We live in a poorly written sci-fi movie",
+      "score": 87,
+      "comments": 33,
+      "url": "https://galshaya.com/sci-fi",
+      "hn": "https://news.ycombinator.com/item?id=51128534"
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "score": 1060,
+      "comments": 489,
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "hn": "https://news.ycombinator.com/item?id=51120999"
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "score": 319,
+      "comments": 147,
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "hn": "https://news.ycombinator.com/item?id=51120890"
+    },
+    {
+      "title": "Computer, Please",
+      "score": 129,
+      "comments": 43,
+      "url": "https://computerplease.dev/",
+      "hn": "https://news.ycombinator.com/item?id=51127216"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "score": 911,
+      "comments": 194,
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "hn": "https://news.ycombinator.com/item?id=51120884"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "score": 397,
+      "comments": 98,
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "hn": "https://news.ycombinator.com/item?id=51127182"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "score": 482,
+      "comments": 148,
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn": "https://news.ycombinator.com/item?id=51120843"
+    }
+  ],
+  "github": [
+    {
+      "name": "anomalyco/bloodshot",
+      "stars": 7899,
+      "lang": "C",
+      "desc": "A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "stars": 5639,
+      "lang": "JavaScript",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "stars": 3905,
+      "lang": "Rust",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 3586,
+      "lang": "C++",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "stars": 2875,
+      "lang": "Kotlin",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "stars": 2679,
+      "lang": "Python",
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any gam",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "name": "constantterm/gln",
+      "stars": 2631,
+      "lang": "Lean",
+      "desc": "",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "stars": 2189,
+      "lang": "C++",
+      "desc": "FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2135,
+      "lang": "TypeScript",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "stars": 1761,
+      "lang": "Swift",
+      "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "url": "https://github.com/brocketdesign/cat-cursor"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-30",
+    "rates": {
+      "CNY": 6.6621,
+      "EUR": 0.94366,
+      "GBP": 0.78747,
+      "JPY": 162.53
+    }
+  },
+  "crypto": {
+    "btc": 51145,
+    "btc_24h": 5.111694159786915,
+    "eth": 1647.28,
+    "eth_24h": 4.517971691567967
+  }
+}

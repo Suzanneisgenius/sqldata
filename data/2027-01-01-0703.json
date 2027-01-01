@@ -1,0 +1,163 @@
+{
+  "utc": "2027-01-01T07:03:15+00:00",
+  "local": "2027-01-01T15:03:15+08:00",
+  "hn": [
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "score": 253,
+      "comments": 45,
+      "url": "https://thelastshelf.org/",
+      "hn": "https://news.ycombinator.com/item?id=51137492"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "score": 776,
+      "comments": 186,
+      "url": "https://river.ai/river-1-base",
+      "hn": "https://news.ycombinator.com/item?id=51136885"
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "score": 54,
+      "comments": 0,
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "hn": "https://news.ycombinator.com/item?id=51139122"
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "score": 61,
+      "comments": 4,
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "hn": "https://news.ycombinator.com/item?id=51136895"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "score": 818,
+      "comments": 601,
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hn": "https://news.ycombinator.com/item?id=51134890"
+    },
+    {
+      "title": "The Joy of Kintsugi",
+      "score": 39,
+      "comments": 6,
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "hn": "https://news.ycombinator.com/item?id=51142878"
+    },
+    {
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "score": 13,
+      "comments": 0,
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "hn": "https://news.ycombinator.com/item?id=51143447"
+    },
+    {
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "score": 63,
+      "comments": 25,
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "hn": "https://news.ycombinator.com/item?id=51133319"
+    },
+    {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "score": 76,
+      "comments": 59,
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "hn": "https://news.ycombinator.com/item?id=51137210"
+    },
+    {
+      "title": "TinyGo on a Macintosh Plus",
+      "score": 23,
+      "comments": 3,
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "hn": "https://news.ycombinator.com/item?id=51124141"
+    }
+  ],
+  "github": [
+    {
+      "name": "zhinea/tinydroid",
+      "stars": 4626,
+      "lang": "Rust",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 4592,
+      "lang": "C++",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "stars": 4264,
+      "lang": "Python",
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any gam",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "stars": 3404,
+      "lang": "Kotlin",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "name": "constantterm/gln",
+      "stars": 3033,
+      "lang": "Lean",
+      "desc": "",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2161,
+      "lang": "TypeScript",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "name": "mino-minomushi/NatuPy",
+      "stars": 1777,
+      "lang": "Python",
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "url": "https://github.com/mino-minomushi/NatuPy"
+    },
+    {
+      "name": "colombo-77/Trapman",
+      "stars": 1526,
+      "lang": "JavaScript",
+      "desc": "Endless honeypot maze for AI attack agents",
+      "url": "https://github.com/colombo-77/Trapman"
+    },
+    {
+      "name": "andrewtdiz/anime-pilot",
+      "stars": 1375,
+      "lang": "TypeScript",
+      "desc": "An anime character built from code in Clay Engine",
+      "url": "https://github.com/andrewtdiz/anime-pilot"
+    },
+    {
+      "name": "WindySha/WinDroid",
+      "stars": 1346,
+      "lang": "C++",
+      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No r",
+      "url": "https://github.com/WindySha/WinDroid"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-31",
+    "rates": {
+      "CNY": 6.6665,
+      "EUR": 0.94473,
+      "GBP": 0.78696,
+      "JPY": 162.6
+    }
+  },
+  "crypto": {
+    "btc": 49334,
+    "btc_24h": -3.0491725688151754,
+    "eth": 1600.89,
+    "eth_24h": -2.4622357344838823
+  }
+}

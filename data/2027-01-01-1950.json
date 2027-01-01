@@ -1,0 +1,163 @@
+{
+  "utc": "2027-01-01T19:50:27+00:00",
+  "local": "2027-01-02T03:50:27+08:00",
+  "hn": [
+    {
+      "title": "TRELLIS.3",
+      "score": 298,
+      "comments": 107,
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "hn": "https://news.ycombinator.com/item?id=51148915"
+    },
+    {
+      "title": "OoOpsie: A new project from Matt Godbolt",
+      "score": 132,
+      "comments": 25,
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "hn": "https://news.ycombinator.com/item?id=51150192"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "score": 698,
+      "comments": 147,
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "hn": "https://news.ycombinator.com/item?id=51146184"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "score": 217,
+      "comments": 237,
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "hn": "https://news.ycombinator.com/item?id=51147917"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "score": 87,
+      "comments": 18,
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "hn": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "score": 131,
+      "comments": 23,
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "hn": "https://news.ycombinator.com/item?id=51148479"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "score": 135,
+      "comments": 38,
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "hn": "https://news.ycombinator.com/item?id=51148557"
+    },
+    {
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "score": 64,
+      "comments": 5,
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "hn": "https://news.ycombinator.com/item?id=51111830"
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "score": 128,
+      "comments": 26,
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "hn": "https://news.ycombinator.com/item?id=51147592"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "score": 181,
+      "comments": 411,
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "hn": "https://news.ycombinator.com/item?id=51146328"
+    }
+  ],
+  "github": [
+    {
+      "name": "zhinea/tinydroid",
+      "stars": 5223,
+      "lang": "Rust",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 5122,
+      "lang": "C++",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "stars": 5070,
+      "lang": "Python",
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any gam",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "stars": 3607,
+      "lang": "Kotlin",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "name": "constantterm/gln",
+      "stars": 3122,
+      "lang": "Lean",
+      "desc": "",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "name": "mino-minomushi/NatuPy",
+      "stars": 2429,
+      "lang": "Python",
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "url": "https://github.com/mino-minomushi/NatuPy"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2171,
+      "lang": "TypeScript",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "name": "colombo-77/Trapman",
+      "stars": 2113,
+      "lang": "JavaScript",
+      "desc": "Endless honeypot maze for AI attack agents",
+      "url": "https://github.com/colombo-77/Trapman"
+    },
+    {
+      "name": "anomalyco/bleed",
+      "stars": 1957,
+      "lang": "-",
+      "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas",
+      "url": "https://github.com/anomalyco/bleed"
+    },
+    {
+      "name": "WindySha/WinDroid",
+      "stars": 1457,
+      "lang": "C++",
+      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No r",
+      "url": "https://github.com/WindySha/WinDroid"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-31",
+    "rates": {
+      "CNY": 6.6665,
+      "EUR": 0.94473,
+      "GBP": 0.78696,
+      "JPY": 162.6
+    }
+  },
+  "crypto": {
+    "btc": 49095,
+    "btc_24h": -0.35160831888264515,
+    "eth": 1612.42,
+    "eth_24h": 1.6337501390163711
+  }
+}

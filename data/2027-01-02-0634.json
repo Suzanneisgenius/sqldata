@@ -1,0 +1,163 @@
+{
+  "utc": "2027-01-02T06:34:26+00:00",
+  "local": "2027-01-02T14:34:26+08:00",
+  "hn": [
+    {
+      "title": "Stewart Brand has died",
+      "score": 334,
+      "comments": 54,
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "hn": "https://news.ycombinator.com/item?id=51155532"
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "score": 78,
+      "comments": 21,
+      "url": "https://ghost.hack.build",
+      "hn": "https://news.ycombinator.com/item?id=51156201"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "score": 455,
+      "comments": 414,
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "hn": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "score": 164,
+      "comments": 77,
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "hn": "https://news.ycombinator.com/item?id=51154827"
+    },
+    {
+      "title": "TRELLIS.3",
+      "score": 765,
+      "comments": 245,
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "hn": "https://news.ycombinator.com/item?id=51148915"
+    },
+    {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "score": 21,
+      "comments": 9,
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "hn": "https://news.ycombinator.com/item?id=51156396"
+    },
+    {
+      "title": "3D printing: How we print our own server parts",
+      "score": 27,
+      "comments": 13,
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "hn": "https://news.ycombinator.com/item?id=51122560"
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "score": 213,
+      "comments": 101,
+      "url": "https://ooopsie.dev/",
+      "hn": "https://news.ycombinator.com/item?id=51146566"
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "score": 202,
+      "comments": 56,
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "hn": "https://news.ycombinator.com/item?id=51092557"
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "score": 207,
+      "comments": 68,
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "hn": "https://news.ycombinator.com/item?id=51151577"
+    }
+  ],
+  "github": [
+    {
+      "name": "zhinea/tinydroid",
+      "stars": 5656,
+      "lang": "Rust",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "stars": 5505,
+      "lang": "Python",
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any gam",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "stars": 3702,
+      "lang": "Kotlin",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "name": "constantterm/gln",
+      "stars": 3163,
+      "lang": "Lean",
+      "desc": "",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "name": "mino-minomushi/NatuPy",
+      "stars": 2700,
+      "lang": "Python",
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "url": "https://github.com/mino-minomushi/NatuPy"
+    },
+    {
+      "name": "colombo-77/Trapman",
+      "stars": 2656,
+      "lang": "JavaScript",
+      "desc": "Endless honeypot maze for AI attack agents",
+      "url": "https://github.com/colombo-77/Trapman"
+    },
+    {
+      "name": "anomalyco/bleed",
+      "stars": 2238,
+      "lang": "-",
+      "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas",
+      "url": "https://github.com/anomalyco/bleed"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "stars": 2180,
+      "lang": "TypeScript",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "name": "WindySha/WinDroid",
+      "stars": 1508,
+      "lang": "C++",
+      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No r",
+      "url": "https://github.com/WindySha/WinDroid"
+    },
+    {
+      "name": "anomalyco/switchblade",
+      "stars": 1466,
+      "lang": "C",
+      "desc": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+      "url": "https://github.com/anomalyco/switchblade"
+    }
+  ],
+  "fx": {
+    "date": "2026-12-31",
+    "rates": {
+      "CNY": 6.6665,
+      "EUR": 0.94473,
+      "GBP": 0.78696,
+      "JPY": 162.6
+    }
+  },
+  "crypto": {
+    "btc": 46929,
+    "btc_24h": -4.91623591970354,
+    "eth": 1526.47,
+    "eth_24h": -4.698985064296028
+  }
+}
